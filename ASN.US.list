@@ -1,5 +1,5 @@
 // ASN Information in US. (https://github.com/missuo/ASN-China)
-// Last Updated: UTC 2026-12-09 01:39:46
+// Last Updated: UTC 2026-12-10 06:06:06
 // Made by Vincent, All rights reserved.
 
 // Hurricane Electric LLC
@@ -70,10 +70,10 @@ IP-ASN,53828
 IP-ASN,4229
 // Amazon.com, Inc.
 IP-ASN,16509
-// AfriCloud LLC
-IP-ASN,209179
 // Mirage Global Technologies LLC
 IP-ASN,403001
+// AfriCloud LLC
+IP-ASN,209179
 // Fastly, Inc.
 IP-ASN,54113
 // Netskope Inc
@@ -96,24 +96,24 @@ IP-ASN,13786
 IP-ASN,14593
 // Riot Games, Inc
 IP-ASN,6507
-// CoreSite
-IP-ASN,2734
 // Yahoo Holdings Inc.
 IP-ASN,10310
+// CoreSite
+IP-ASN,2734
 // Apple Inc.
 IP-ASN,714
 // FDCservers.net
 IP-ASN,30058
 // IBM Cloud
 IP-ASN,36351
-// Packet Clearing House, Inc.
-IP-ASN,3856
 // Macarne.com
 IP-ASN,64289
-// Atlantic Metro Communications II, Inc.
-IP-ASN,29838
+// Packet Clearing House, Inc.
+IP-ASN,3856
 // Microsoft Corporation
 IP-ASN,8075
+// Atlantic Metro Communications II, Inc.
+IP-ASN,29838
 // Blizzard Entertainment, Inc
 IP-ASN,57976
 // Automattic, Inc
@@ -124,26 +124,26 @@ IP-ASN,22773
 IP-ASN,33353
 // US Internet Corp
 IP-ASN,10242
-// BroadbandONE, LLC
-IP-ASN,19151
-// Roblox
-IP-ASN,22697
 // TeraSwitch Networks Inc.
 IP-ASN,20326
-// The Fusion Network, LLC
-IP-ASN,19754
+// Roblox
+IP-ASN,22697
+// BroadbandONE, LLC
+IP-ASN,19151
 // Cisco OpenDNS, LLC
 IP-ASN,36692
+// The Fusion Network, LLC
+IP-ASN,19754
 // WNET TELECOM USA Corp.
 IP-ASN,1820
 // CacheFly
 IP-ASN,30081
+// DigitalOcean, LLC
+IP-ASN,14061
 // VeriSign Global Registry Services
 IP-ASN,26415
 // GTHost
 IP-ASN,63023
-// DigitalOcean, LLC
-IP-ASN,14061
 // eBay, Inc
 IP-ASN,62955
 // Edgevana, Inc.
@@ -156,6 +156,8 @@ IP-ASN,13737
 IP-ASN,7342
 // CDS Global Cloud Co., Ltd
 IP-ASN,63199
+// Adaptive Data Networks, LLC
+IP-ASN,23367
 // Wholesail networks LLC
 IP-ASN,20055
 // RingCentral Inc
@@ -178,216 +180,214 @@ IP-ASN,29802
 IP-ASN,11019
 // Network Edge LLC
 IP-ASN,7201
-// WholeSale Internet, Inc.
-IP-ASN,32097
 // CenturyLink Communications, LLC
 IP-ASN,209
+// WholeSale Internet, Inc.
+IP-ASN,32097
 // Disney Worldwide Services, Inc.
 IP-ASN,23344
 // Tricetel, Inc.
 IP-ASN,10761
-// PAVLOV MEDIA INC
-IP-ASN,23473
 // Transtelco Inc
 IP-ASN,32098
+// PAVLOV MEDIA INC
+IP-ASN,23473
 // Triplebit
 IP-ASN,401332
 // Windstream Communications LLC
 IP-ASN,7029
-// Oracle Corporation
-IP-ASN,31898
-// Adaptive Data Networks, LLC
-IP-ASN,23367
 // Dropbox, Inc.
 IP-ASN,19679
-// Latigo, LLC
-IP-ASN,19684
+// Oracle Corporation
+IP-ASN,31898
 // Arista Networks, Inc.
 IP-ASN,53766
+// Latigo, LLC
+IP-ASN,19684
 // Lancaster Lebanon Intermediate Unit 13
 IP-ASN,14773
 // NSFOCUS, Inc.
 IP-ASN,8757
-// PubMatic, Inc.
-IP-ASN,62713
-// Misaka Network, Inc.
-IP-ASN,57695
 // Ryamer, LLC
 IP-ASN,400587
+// PubMatic, Inc.
+IP-ASN,62713
 // Servers.com, Inc.
 IP-ASN,7979
-// The University of Alabama Athletics
-IP-ASN,401731
+// Misaka Network, Inc.
+IP-ASN,57695
 // UPIX NETWORKS INTERNATIONAL LLC
 IP-ASN,40850
+// The University of Alabama Athletics
+IP-ASN,401731
 // Level 3 Communications, Inc. (GBLX)
 IP-ASN,3549
-// IBM
-IP-ASN,62597
 // PhoenixNAP LLC
 IP-ASN,12189
+// IBM
+IP-ASN,62597
 // Ordinal Advisors LLC
 IP-ASN,401703
-// DNS-OARC
-IP-ASN,112
+// Docusign, Inc
+IP-ASN,62856
 // Jump Trading LLC
 IP-ASN,40339
 // Ausra LLC
 IP-ASN,400818
-// Docusign, Inc
-IP-ASN,62856
+// DNS-OARC
+IP-ASN,112
 // Verizon Business
 IP-ASN,5650
-// Magnite, Inc.
-IP-ASN,26667
 // Comcast Cable Communications, LLC
 IP-ASN,33491
-// TierPoint, LLC
-IP-ASN,17378
+// Magnite, Inc.
+IP-ASN,26667
 // CoreWeave, Inc
 IP-ASN,33425
+// TierPoint, LLC
+IP-ASN,17378
 // Columbus Networks USA, Inc.
 IP-ASN,23520
 // Cloudflare, Inc.
 IP-ASN,14789
+// FirstLight Networks, LLC
+IP-ASN,13536
 // Rackspace Hosting
 IP-ASN,12200
 // 8x8, Inc.
 IP-ASN,13896
-// FirstLight Networks, LLC
-IP-ASN,13536
-// The George Washington University
-IP-ASN,11039
 // Sangoma US Inc.
 IP-ASN,32035
+// The George Washington University
+IP-ASN,11039
 // Nexeon Technologies, Inc.
 IP-ASN,20278
 // Dialpad, Inc.
 IP-ASN,63399
 // Charter Communications LLC
 IP-ASN,20115
-// RCN
-IP-ASN,6079
-// Florida International University
-IP-ASN,20080
-// WiscNet
-IP-ASN,2381
 // Serverel Inc.
 IP-ASN,50245
-// Quantcast Corporation
-IP-ASN,27281
+// Florida International University
+IP-ASN,20080
 // SD Data Center
 IP-ASN,13984
+// RCN
+IP-ASN,6079
+// WiscNet
+IP-ASN,2381
+// Quantcast Corporation
+IP-ASN,27281
 // Verizon Business/UUnet Europe
 IP-ASN,702
 // LSHIY LLC
 IP-ASN,955
 // Psychz Networks
 IP-ASN,40676
+// CrashPlan
+IP-ASN,62715
 // NEGU
 IP-ASN,54309
 // Latitude.sh
 IP-ASN,396356
-// Missouri Network Alliance, LLC
-IP-ASN,19009
-// CrashPlan
-IP-ASN,62715
-// Hivelocity LLC
-IP-ASN,61317
 // Joyent, Inc.
 IP-ASN,26464
+// Missouri Network Alliance, LLC
+IP-ASN,19009
 // Unite Private Networks LLC.
 IP-ASN,15164
+// Iland Internet Solutions Corporation
+IP-ASN,14127
+// Hivelocity LLC
+IP-ASN,61317
+// Kentik Technologies, Inc.
+IP-ASN,207063
 // ZSCALER, INC.
 IP-ASN,22616
 // LAKENETWORKS
 IP-ASN,6517
-// Kentik Technologies, Inc.
-IP-ASN,207063
-// Iland Internet Solutions Corporation
-IP-ASN,14127
 // Backblaze Inc
 IP-ASN,40401
-// CTS Communications Corp
-IP-ASN,19653
 // PenTeleData Inc.
 IP-ASN,3737
-// TGLOBAL NETWORKS
-IP-ASN,53427
+// CTS Communications Corp
+IP-ASN,19653
+// ICANN
+IP-ASN,20144
 // University of Vermont
 IP-ASN,1351
 // Charter Communications Inc
 IP-ASN,10796
-// ICANN
-IP-ASN,20144
 // Liquid Web, L.L.C
 IP-ASN,32244
-// AT&T Enterprises, LLC
-IP-ASN,2687
+// TGLOBAL NETWORKS
+IP-ASN,53427
 // Packet Host, Inc.
 IP-ASN,54825
+// AT&T Enterprises, LLC
+IP-ASN,2687
 // Ensono LP
 IP-ASN,19229
-// Joink, LLC
-IP-ASN,32709
 // GLOBAL ONE
 IP-ASN,10282
 // Gregory Shapiro
 IP-ASN,199518
+// Joink, LLC
+IP-ASN,32709
 // Uniti Fiber Holdings Inc.
 IP-ASN,13760
-// Kawaii Networks LLC
-IP-ASN,27523
 // Comcast Cable Communications, LLC
 IP-ASN,7922
 // MoeDove LLC
 IP-ASN,44324
+// Kawaii Networks LLC
+IP-ASN,27523
 // TaoNet
 IP-ASN,40776
 // Total Uptime Technologies, LLC
 IP-ASN,53334
 // Red Team LTD
 IP-ASN,401418
-// StormyCloud Inc
-IP-ASN,400226
 // Cisco Systems, Inc.
 IP-ASN,55219
+// StormyCloud Inc
+IP-ASN,400226
 // Wave Broadband
 IP-ASN,11404
 // Internet2
 IP-ASN,11164
-// FiberState, LLC
-IP-ASN,26042
+// Sharktech
+IP-ASN,46844
 // Neptune Networks, LLC
 IP-ASN,21700
 // 123.Net, Inc.
 IP-ASN,12129
-// Sharktech
-IP-ASN,46844
+// FiberState, LLC
+IP-ASN,26042
 // Flexential Colorado Corp.
 IP-ASN,13649
 // Comcast Cable Communications, LLC
 IP-ASN,33651
-// CallTower, Inc.
-IP-ASN,20340
 // Limestone Networks, Inc.
 IP-ASN,46475
-// Facebook, Inc.
-IP-ASN,63293
+// CallTower, Inc.
+IP-ASN,20340
 // Conversant LLC
 IP-ASN,41041
+// Facebook, Inc.
+IP-ASN,63293
 // Kerfuffle, LLC
 IP-ASN,35008
 // RackGenius
 IP-ASN,32002
-// PureVoltage Hosting Inc.
-IP-ASN,971
 // CITADEL ENTERPRISE AMERICAS LLC
 IP-ASN,13631
-// Charter Communications Inc
-IP-ASN,20001
+// PureVoltage Hosting Inc.
+IP-ASN,971
 // CubePath
 IP-ASN,26141
+// Charter Communications Inc
+IP-ASN,20001
 // Cogent Communications, LLC
 IP-ASN,4004
 // Rumble USA Inc.
@@ -436,136 +436,140 @@ IP-ASN,1003
 IP-ASN,7795
 // Nova86
 IP-ASN,401538
-// FairlawnGig.net
-IP-ASN,396238
 // Twin City VoIP, Inc.
 IP-ASN,32621
 // Salesforce, Inc.
 IP-ASN,14340
+// FairlawnGig.net
+IP-ASN,396238
 // Verizon Business/UUnet ASPAC
 IP-ASN,703
-// Comcast Cable Communications, LLC
-IP-ASN,33287
 // ThousandEyes LLC
 IP-ASN,50414
+// P Foundation
+IP-ASN,399728
+// Comcast Cable Communications, LLC
+IP-ASN,33287
 // Metronet
 IP-ASN,30600
 // Optimum
 IP-ASN,19108
-// P Foundation
-IP-ASN,399728
-// CYBERVERSE LLC
-IP-ASN,216211
-// Zappie Host LLC
-IP-ASN,61138
+// Purple Computer North America, Inc.
+IP-ASN,14054
 // ESpace Networks
 IP-ASN,400514
+// CYBERVERSE LLC
+IP-ASN,216211
+// Charter Communications Inc
+IP-ASN,11427
+// Zappie Host LLC
+IP-ASN,61138
 // Comcast Cable Communications, LLC
 IP-ASN,33657
 // Internet2
 IP-ASN,11537
 // Planters Communications, LLC
 IP-ASN,26744
-// Purple Computer North America, Inc.
-IP-ASN,14054
-// Charter Communications Inc
-IP-ASN,11427
-// Nebula Global LLC
-IP-ASN,18186
-// STACKS INC
-IP-ASN,398704
 // DOXX.NET CORPORATION
 IP-ASN,16740
+// STACKS INC
+IP-ASN,398704
+// Nebula Global LLC
+IP-ASN,18186
 // Akari Networks LLC
 IP-ASN,983
-// 7Hoop Network Telecom, LLC
-IP-ASN,63066
 // 8x8 Inc
 IP-ASN,44965
 // OHANACRAFT, LLC
 IP-ASN,398447
+// DALnet
+IP-ASN,31800
+// 7Hoop Network Telecom, LLC
+IP-ASN,63066
+// iManage, LLC
+IP-ASN,395505
 // T-Mobile USA, Inc.
 IP-ASN,21928
 // Amplex Electric, Inc.
 IP-ASN,20205
 // Afilias, Inc.
 IP-ASN,12041
-// Google LLC
-IP-ASN,36040
-// DALnet
-IP-ASN,31800
 // Comcast Cable Communications, LLC
 IP-ASN,7016
 // Edge Network Services LLC
 IP-ASN,395915
-// iManage, LLC
-IP-ASN,395505
 // nonexiste.net
 IP-ASN,26457
 // Momentum Telecom, Inc.
 IP-ASN,25645
 // Rightfiber
 IP-ASN,13807
-// Ting Fiber Inc.
-IP-ASN,32133
-// YOUR.ORG, INC.
-IP-ASN,19255
 // USC / UFMG PEERING Research Testbed
 IP-ASN,47065
-// Versa Networks, Inc.
-IP-ASN,400318
+// Ting Fiber Inc.
+IP-ASN,32133
 // Aryaka Networks, Inc.
 IP-ASN,11179
-// GoDaddy.com, LLC
-IP-ASN,26496
+// Versa Networks, Inc.
+IP-ASN,400318
 // F5, Inc.
 IP-ASN,55002
-// LS Networks
-IP-ASN,25899
+// YOUR.ORG, INC.
+IP-ASN,19255
 // Enzu Inc
 IP-ASN,18978
-// Airstream Communications, LLC
-IP-ASN,11796
 // Krypt Technologies
 IP-ASN,4213
 // Carnival Corporation
 IP-ASN,30598
+// LS Networks
+IP-ASN,25899
+// Airstream Communications, LLC
+IP-ASN,11796
+// Acronis
+IP-ASN,53991
 // DMIT Cloud Services
 IP-ASN,906
 // FirstDigital Communications, LLC
 IP-ASN,13415
-// Acronis
-IP-ASN,53991
 // Aspitex LLC
 IP-ASN,402767
+// 6connect, Inc.
+IP-ASN,8038
 // LETSCLOUD
 IP-ASN,396509
 // Aureon Network Services
 IP-ASN,5056
-// Midcontinent Communications
-IP-ASN,11232
-// 6connect, Inc.
-IP-ASN,8038
-// GOLD DATA USA INC
-IP-ASN,394684
 // LEXISNEXIS RISK SOLUTIONS INC.
 IP-ASN,30286
+// Midcontinent Communications
+IP-ASN,11232
 // Bigleaf Networks, Inc.
 IP-ASN,62642
+// GOLD DATA USA INC
+IP-ASN,394684
 // San Francisco Metropolitan Internet Exchange (SFMIX)
 IP-ASN,40271
 // US Signal Company, L.L.C.
 IP-ASN,26554
-// Missouri Network Alliance, LLC
-IP-ASN,62943
-// Pilot Fiber, Inc.
-IP-ASN,46450
 // Rozint
 IP-ASN,21738
 // WebNX, Inc.
 IP-ASN,18450
+// Missouri Network Alliance, LLC
+IP-ASN,62943
+// Pilot Fiber, Inc.
+IP-ASN,46450
+// Inteliglobe USA, Inc.
+IP-ASN,16921
+// Zenlayer Inc
+IP-ASN,62610
 // Mikrotec Internet Services
 IP-ASN,3801
+// Google LLC
+IP-ASN,36040
+// AT&T Enterprises, LLC
+IP-ASN,2688
 // Iron Mountain Data Center
 IP-ASN,12025
 // FloridaNet
@@ -574,40 +578,36 @@ IP-ASN,11096
 IP-ASN,7843
 // OARnet
 IP-ASN,600
-// Inteliglobe USA, Inc.
-IP-ASN,16921
+// GoDaddy.com, LLC
+IP-ASN,26496
 // ORANGE BUSINESS SERVICES U.S. Inc.
 IP-ASN,6853
-// TowardEX Technologies International, Inc.
-IP-ASN,27552
-// AT&T Enterprises, LLC
-IP-ASN,2688
-// Zenlayer Inc
-IP-ASN,62610
 // Vital Network Group, LLC
 IP-ASN,62296
-// Accretive Networks
-IP-ASN,4258
+// Two P
+IP-ASN,6140
+// TowardEX Technologies International, Inc.
+IP-ASN,27552
 // FiberLight, LLC
 IP-ASN,13876
-// Vorsk LLC
-IP-ASN,22296
+// Accretive Networks
+IP-ASN,4258
 // Comcast Cable Communications, LLC
 IP-ASN,33659
 // Austin Hadley, Sole Proprietorship
 IP-ASN,17290
 // Tiktok U.S. Data Security Inc.
 IP-ASN,11983
-// Two P
-IP-ASN,6140
-// FranTech Solutions
-IP-ASN,53667
 // Tier.Net Technologies LLC
 IP-ASN,397423
 // Zayo Bandwidth
 IP-ASN,33132
 // Capcon Networks
 IP-ASN,14016
+// FranTech Solutions
+IP-ASN,53667
+// Vorsk LLC
+IP-ASN,22296
 // Charter Communications Inc
 IP-ASN,11351
 // Tcloudnet
@@ -616,90 +616,92 @@ IP-ASN,399077
 IP-ASN,101
 // Cablevision Systems Corp.
 IP-ASN,6128
-// Syringa Networks, LLC
-IP-ASN,15305
-// Verizon Business
-IP-ASN,14551
-// Wasabi Technologies, Inc.
-IP-ASN,395717
 // Conterra
 IP-ASN,32505
 // Spirit Communications
 IP-ASN,2711
+// Syringa Networks, LLC
+IP-ASN,15305
+// Verizon Business
+IP-ASN,14551
 // Railway
 IP-ASN,400940
-// One Ring Networks, Inc.
-IP-ASN,35985
-// Global Broadband Solution Inc
-IP-ASN,43256
-// LightEdge Solutions
-IP-ASN,11320
-// Bloomberg, LP
-IP-ASN,10361
-// e-planning
-IP-ASN,399668
-// Rightfiber
-IP-ASN,23404
+// Wasabi Technologies, Inc.
+IP-ASN,395717
 // ServerKing.io, LLC
 IP-ASN,9423
+// One Ring Networks, Inc.
+IP-ASN,35985
+// LightEdge Solutions
+IP-ASN,11320
+// Global Broadband Solution Inc
+IP-ASN,43256
 // Orchest Technologies
 IP-ASN,400317
-// X99
-IP-ASN,398991
+// e-planning
+IP-ASN,399668
 // Another Corporate ISP, LLC
 IP-ASN,32329
-// NetO Corp
-IP-ASN,401322
+// Rightfiber
+IP-ASN,23404
+// Bloomberg, LP
+IP-ASN,10361
+// X99
+IP-ASN,398991
 // CABLE ONE, INC.
 IP-ASN,11492
+// NetO Corp
+IP-ASN,401322
 // Northwest Open Access Network
 IP-ASN,16713
 // 5005 LLC
 IP-ASN,401988
-// Hotwire Communications
-IP-ASN,23089
 // Interserver, Inc
 IP-ASN,19318
+// Hotwire Communications
+IP-ASN,23089
 // Sumofiber
 IP-ASN,4226
 // GitHub, Inc.
 IP-ASN,36459
+// June Slater
+IP-ASN,203729
 // CyrusOne LLC
 IP-ASN,62
 // DoD Network Information Center
 IP-ASN,27064
-// June Slater
-IP-ASN,203729
 // Charter Communications LLC
 IP-ASN,11426
-// Planet Networks
-IP-ASN,3580
-// Missouri Network Alliance, LLC
-IP-ASN,30517
-// NTT America, Inc.
-IP-ASN,11158
-// Alaska Communications Systems Group, Inc.
-IP-ASN,7782
-// Cincinnati Bell Telephone Company LLC
-IP-ASN,6181
 // 3Com Net Router
 IP-ASN,46890
 // EMBNEX, LLC
 IP-ASN,401661
 // ZFS.RENT LLC
 IP-ASN,38439
-// The Trade Desk, Inc.
-IP-ASN,26459
+// Planet Networks
+IP-ASN,3580
+// Missouri Network Alliance, LLC
+IP-ASN,30517
+// Dekkapok LLC
+IP-ASN,218321
+// NTT America, Inc.
+IP-ASN,11158
+// Alaska Communications Systems Group, Inc.
+IP-ASN,7782
+// Cincinnati Bell Telephone Company LLC
+IP-ASN,6181
 // PhotoShelter, Inc.
 IP-ASN,23161
 // XNNET LLC
 IP-ASN,932
-// Ezee Fiber
-IP-ASN,35847
 // Pixel Factory
 IP-ASN,32425
+// The Trade Desk, Inc.
+IP-ASN,26459
 // Comcast Cable Communications, LLC
 IP-ASN,13367
+// Ezee Fiber
+IP-ASN,35847
 // Starry, Inc.
 IP-ASN,395354
 // Comcast Cable Communications, LLC
@@ -718,116 +720,114 @@ IP-ASN,7385
 IP-ASN,41378
 // MISIU LLC
 IP-ASN,401896
-// Web Werks
-IP-ASN,33480
 // Vertex Connectivity LLC
 IP-ASN,149513
+// Vero Broadband
+IP-ASN,6653
+// Web Werks
+IP-ASN,33480
 // FastTrack Communications Inc.
 IP-ASN,30688
 // Summit Broadband
 IP-ASN,23314
 // LEARN
 IP-ASN,22645
-// Vero Broadband
-IP-ASN,6653
+// MetTel
+IP-ASN,16524
 // Digital Fortress
 IP-ASN,6423
 // Comcast Cable Communications, LLC
 IP-ASN,33650
+// MTNSAT Holdings LLC
+IP-ASN,32806
 // PureVoltage Hosting Inc.
 IP-ASN,26548
-// MetTel
-IP-ASN,16524
-// C Spire Fiber
-IP-ASN,11272
+// HLITSERVICES LLC
+IP-ASN,26520
 // TATA COMMUNICATIONS (AMERICA) INC
 IP-ASN,6421
 // NYSERNet
 IP-ASN,3630
 // Comcast Cable Communications, LLC
 IP-ASN,33668
-// MTNSAT Holdings LLC
-IP-ASN,32806
 // General Motors LLC
 IP-ASN,30383
 // Connecticut Education Network
 IP-ASN,22742
-// Blockinetic LLC
-IP-ASN,13849
-// AZURE TECHNOLOGY CO., LIMITED
-IP-ASN,53587
+// C Spire Fiber
+IP-ASN,11272
+// Comcast Cable Communications, LLC
+IP-ASN,7725
 // NameCrane LLC
 IP-ASN,46824
 // NYSERNet
 IP-ASN,3754
 // GPIEX INC
 IP-ASN,32217
-// HLITSERVICES LLC
-IP-ASN,26520
+// Blockinetic LLC
+IP-ASN,13849
 // SDN Communications
 IP-ASN,13576
-// Comcast Cable Communications, LLC
-IP-ASN,7725
 // Illinois Century Network
 IP-ASN,6325
-// Charter Communications, Inc
-IP-ASN,33363
+// AZURE TECHNOLOGY CO., LIMITED
+IP-ASN,53587
+// Geoscry Network LLC
+IP-ASN,402279
+// ServerSP LLC
+IP-ASN,214456
 // Webpass Inc.
 IP-ASN,19165
 // Zayo Bandwidth
 IP-ASN,11686
-// Geoscry Network LLC
-IP-ASN,402279
-// Xiber
-IP-ASN,393950
+// Stealth Communications Services, LLC
+IP-ASN,8002
+// Charter Communications, Inc
+IP-ASN,33363
 // MTC Communications, Inc.
 IP-ASN,14363
 // WideOpenWest Finance LLC
 IP-ASN,12083
-// Stealth Communications Services, LLC
-IP-ASN,8002
 // CNServer LLC
 IP-ASN,7488
 // Comcast Cable Communications, LLC
 IP-ASN,33490
 // EPB Fiber Optics
 IP-ASN,26827
+// Xiber
+IP-ASN,393950
 // Comcast Cable Communications, LLC
 IP-ASN,33660
-// Kazehana Networks LLC
-IP-ASN,30690
-// XFERNET
-IP-ASN,27630
 // ServerForge LLC
 IP-ASN,23428
-// ServerSP LLC
-IP-ASN,214456
 // Isomedia, Inc.
 IP-ASN,18530
 // DACS-IX
 IP-ASN,6515
 // VOLICO
 IP-ASN,33724
+// Kazehana Networks LLC
+IP-ASN,30690
+// XFERNET
+IP-ASN,27630
 // Wowrack.com
 IP-ASN,23033
 // NetLab Global
 IP-ASN,979
 // Shenandoah Cable Television LLC
 IP-ASN,4922
-// Zito Media, L.P.
-IP-ASN,26801
 // Blackfoot Telephone Cooperative, Inc.
 IP-ASN,21947
-// Matanuska Telecom Association, Incorporated
-IP-ASN,11090
-// Georgia Institute of Technology
-IP-ASN,10490
-// Fatbeam, LLC
-IP-ASN,55039
 // Maiyun Zhang
 IP-ASN,211585
 // imput
 IP-ASN,16909
+// Fatbeam, LLC
+IP-ASN,55039
+// Zito Media, L.P.
+IP-ASN,26801
+// Georgia Institute of Technology
+IP-ASN,10490
 // Cologix, Inc
 IP-ASN,8001
 // CNSERVERS LLC
@@ -838,6 +838,8 @@ IP-ASN,6315
 IP-ASN,4150
 // GigeNET
 IP-ASN,32181
+// SYNERGY BROADBAND
+IP-ASN,22768
 // InMotion Hosting, Inc.
 IP-ASN,22611
 // NSI Hosting
@@ -850,18 +852,16 @@ IP-ASN,10753
 IP-ASN,10674
 // T-Mobile USA, Inc.
 IP-ASN,6614
-// Cloudpath
-IP-ASN,33570
 // MOJOHOST
 IP-ASN,27589
-// SYNERGY BROADBAND
-IP-ASN,22768
 // Fidium
 IP-ASN,12042
 // HostHatch, LLC
 IP-ASN,63473
-// Stratus Networks
-IP-ASN,40948
+// Cloudpath
+IP-ASN,33570
+// IdeaTek Telcom, LLC
+IP-ASN,27425
 // IRIS Networks
 IP-ASN,11758
 // Hughes Network Systems, LLC
@@ -872,42 +872,42 @@ IP-ASN,64213
 IP-ASN,53684
 // Metro Communications Company
 IP-ASN,53610
-// Redoubt Networks
-IP-ASN,400304
 // DIAMOND STATE NETWORKS, LLC
 IP-ASN,400146
-// IDC Cube
-IP-ASN,36530
 // Vyve Broadband
 IP-ASN,35986
 // Actual Broadband
 IP-ASN,32913
-// IdeaTek Telcom, LLC
-IP-ASN,27425
+// Data Network Solutions
+IP-ASN,31950
 // Kansas Fiber Network, LLC
 IP-ASN,13329
 // Turtle Rock Studios, Inc.
 IP-ASN,897
 // Sho Me Technologies, LLC
 IP-ASN,55140
+// Stratus Networks
+IP-ASN,40948
 // Path Network, Inc.
 IP-ASN,396998
-// Data Network Solutions
-IP-ASN,31950
-// Buckeye Cablevision, Inc.
-IP-ASN,13490
-// Virginia Polytechnic Institute and State Univ.
-IP-ASN,40220
 // OzarksGo, LLC
 IP-ASN,395662
-// HostPapa
-IP-ASN,36352
-// Comcast Cable Communications, LLC
-IP-ASN,33662
 // DQE Communications LLC
 IP-ASN,33154
 // Starry, Inc.
 IP-ASN,27611
+// Buckeye Cablevision, Inc.
+IP-ASN,13490
+// 24 SHELLS
+IP-ASN,55081
+// Virginia Polytechnic Institute and State Univ.
+IP-ASN,40220
+// Redoubt Networks
+IP-ASN,400304
+// IDC Cube
+IP-ASN,36530
+// Comcast Cable Communications, LLC
+IP-ASN,33662
 // Charter Communications LLC
 IP-ASN,22677
 // Advin Services LLC
@@ -916,10 +916,10 @@ IP-ASN,22295
 IP-ASN,11740
 // OCTOPUS WEB SOLUTION INC
 IP-ASN,984
-// 24 SHELLS
-IP-ASN,55081
 // E2W Solutions LLC
 IP-ASN,394414
+// HostPapa
+IP-ASN,36352
 // DoubleVerify, Inc.
 IP-ASN,36062
 // United States Department of Defense (DoD)
@@ -938,6 +938,8 @@ IP-ASN,13977
 IP-ASN,40009
 // CenturyLink Communications, LLC
 IP-ASN,3561
+// Montgomery County Intermediate Unit
+IP-ASN,32554
 // VoIPster Communications, INC.
 IP-ASN,32030
 // ARK Data Centers LLC
@@ -948,48 +950,50 @@ IP-ASN,12213
 IP-ASN,8796
 // Chevron Corporation
 IP-ASN,7862
-// WhiteLabel IT Solutions Corp
-IP-ASN,394625
-// Montgomery County Intermediate Unit
-IP-ASN,32554
-// LD Telecommunications, Inc.
-IP-ASN,32270
-// Amazon.com, Inc.
-IP-ASN,14618
-// CONSOLIDATED TELEPHONE COMPANY
-IP-ASN,64227
 // BankOnIT, L.L.C.
 IP-ASN,46416
 // VoltNet inc
 IP-ASN,40779
+// WhiteLabel IT Solutions Corp
+IP-ASN,394625
+// MULTACOM CORPORATION
+IP-ASN,35916
+// LD Telecommunications, Inc.
+IP-ASN,32270
+// Amazon.com, Inc.
+IP-ASN,14618
+// Matanuska Telecom Association, Incorporated
+IP-ASN,11090
+// CONSOLIDATED TELEPHONE COMPANY
+IP-ASN,64227
 // LTech Solutions, Ltd.
 IP-ASN,39937
 // Sail Internet, Inc.
 IP-ASN,396097
-// MULTACOM CORPORATION
-IP-ASN,35916
 // Race Tech, LLC
 IP-ASN,30041
 // ServerPoint.com
 IP-ASN,26277
-// Dekkapok LLC
-IP-ASN,218321
 // Comcast Cable Communications, LLC
 IP-ASN,21508
+// Ntirety, Inc.
+IP-ASN,20021
 // SUBRIGO CORPORATION
 IP-ASN,19257
+// 1GSERVERS, LLC
+IP-ASN,14315
 // NYI
 IP-ASN,11403
 // Dynascale Technologies, Inc.
 IP-ASN,7296
+// Blue Origin Enterprises, L.P.
+IP-ASN,55244
 // Web of Nevada
 IP-ASN,32943
 // Silver Star Communications
 IP-ASN,26223
 // Bel Air Internet, LLC
 IP-ASN,23316
-// Ntirety, Inc.
-IP-ASN,20021
 // Natural Wireless, LLC
 IP-ASN,18616
 // Expedient
@@ -1000,8 +1004,6 @@ IP-ASN,14609
 IP-ASN,12271
 // Montana Opticom, LLC
 IP-ASN,11924
-// Blue Origin Enterprises, L.P.
-IP-ASN,55244
 // GorillaServers, Inc.
 IP-ASN,53850
 // SmarterBroadband
@@ -1010,14 +1012,14 @@ IP-ASN,46276
 IP-ASN,397301
 // PS Lightwave
 IP-ASN,394437
+// Armstrong
+IP-ASN,27364
 // Nextlink Broadband
 IP-ASN,26077
-// BrightRidge
-IP-ASN,22987
+// FriendFinder Networks Inc
+IP-ASN,25875
 // Opus Interactive
 IP-ASN,14380
-// 1GSERVERS, LLC
-IP-ASN,14315
 // SendGrid, Inc.
 IP-ASN,11377
 // Wintek Corporation
@@ -1028,26 +1030,30 @@ IP-ASN,54566
 IP-ASN,401401
 // C3
 IP-ASN,32415
-// Armstrong
-IP-ASN,27364
-// FriendFinder Networks Inc
-IP-ASN,25875
 // King County Gov
 IP-ASN,2544
+// BrightRidge
+IP-ASN,22987
 // Multi Media LLC
 IP-ASN,21505
+// Arbor Cloud
+IP-ASN,19905
 // APPRISS INC
 IP-ASN,19783
 // IFX Corporation
 IP-ASN,18747
 // SERVICENOW, INC.
 IP-ASN,16839
+// Gigstreem
+IP-ASN,14277
 // ACD.net
 IP-ASN,14103
 // Slic Network Solutions, Inc
 IP-ASN,11722
 // TouchTone Communications
 IP-ASN,63306
+// OneNet
+IP-ASN,5078
 // Black Mesa Corporation
 IP-ASN,46997
 // QuickPacket, LLC
@@ -1062,22 +1068,14 @@ IP-ASN,32798
 IP-ASN,30110
 // Rainier Connect
 IP-ASN,20394
-// Arbor Cloud
-IP-ASN,19905
 // Hosted Backbone
 IP-ASN,14713
 // Paul Bunyan Communications
 IP-ASN,14371
-// Gigstreem
-IP-ASN,14277
 // IPiFony Systems, Inc.
 IP-ASN,6082
-// OneNet
-IP-ASN,5078
-// Aseva LLC
-IP-ASN,4927
-// Conexon Connect
-IP-ASN,399898
+// ROUTE 95 LLC
+IP-ASN,59729
 // Internet Systems Consortium, Inc.
 IP-ASN,3557
 // Digital Fortress
@@ -1100,18 +1098,20 @@ IP-ASN,11767
 IP-ASN,81
 // VIVID-HOSTING LLC
 IP-ASN,64200
-// ROUTE 95 LLC
-IP-ASN,59729
 // EdgeUno, Inc.
 IP-ASN,51095
 // Stripe, Inc.
 IP-ASN,5091
+// Aseva LLC
+IP-ASN,4927
 // Fireline Network Solutions, Inc.
 IP-ASN,40511
 // Strato Labs Inc
 IP-ASN,402230
 // Morristown Utility Systems
 IP-ASN,40128
+// Conexon Connect
+IP-ASN,399898
 // Imaging Bay, Inc.
 IP-ASN,399606
 // FyberCom, LLC
@@ -1128,16 +1128,24 @@ IP-ASN,27400
 IP-ASN,2728
 // PogoZone
 IP-ASN,23175
+// INOC, LLC
+IP-ASN,22302
 // JAB Wireless, INC.
 IP-ASN,17306
+// Consolidated Smart Systems LLC
+IP-ASN,14978
 // SolidNetwork Technologies, Inc.
 IP-ASN,14401
 // Fidium
 IP-ASN,6300
 // University of Minnesota
 IP-ASN,57
+// Zenixcloud Inc
+IP-ASN,402506
 // Crimson Pacific Networks, LLC
 IP-ASN,401903
+// Quality Technology Services, LLC
+IP-ASN,40107
 // Hoplite Industries, Inc.
 IP-ASN,395657
 // Global Net
@@ -1154,12 +1162,8 @@ IP-ASN,30404
 IP-ASN,30036
 // FIRST STEP INTERNET, LLC
 IP-ASN,23138
-// INOC, LLC
-IP-ASN,22302
 // Allo Communications LLC
 IP-ASN,15108
-// Consolidated Smart Systems LLC
-IP-ASN,14978
 // HopOne Internet Corporation
 IP-ASN,14361
 // Lambda
@@ -1172,10 +1176,6 @@ IP-ASN,72
 IP-ASN,55134
 // VegasNAP, LLC
 IP-ASN,53340
-// Quality Technology Services, LLC
-IP-ASN,40107
-// Unwired Broadband, LLC
-IP-ASN,33548
 // Internet Invest, Ltd.
 IP-ASN,28907
 // ORANGE BUSINESS SERVICES U.S. Inc.
@@ -1192,8 +1192,6 @@ IP-ASN,13331
 IP-ASN,63303
 // Socket Holdings Corporation
 IP-ASN,4581
-// Zenixcloud Inc
-IP-ASN,402506
 // Mach Dilemma, LLC
 IP-ASN,40138
 // Alliance Broadband
@@ -1204,6 +1202,8 @@ IP-ASN,36591
 IP-ASN,36416
 // Knoxville Utilities Board
 IP-ASN,33566
+// Unwired Broadband, LLC
+IP-ASN,33548
 // Nuclearfallout Enterprises, Inc.
 IP-ASN,32751
 // Anthem Broadband
@@ -1220,8 +1220,6 @@ IP-ASN,2153
 IP-ASN,197569
 // Washington Broadband, Inc.
 IP-ASN,19116
-// 4 Less Communications, Inc.
-IP-ASN,16912
 // Surf Air Wireless, LLC
 IP-ASN,13428
 // Gorge Networks LLC
@@ -1234,12 +1232,16 @@ IP-ASN,10835
 IP-ASN,10594
 // STELLAR Broadband
 IP-ASN,10423
+// Global IP Networks INC
+IP-ASN,7819
 // Johns Hopkins University Applied Physics Laboratory
 IP-ASN,77
 // Quik, LLC
 IP-ASN,55270
 // Xodo Technology, LLC.
 IP-ASN,44570
+// Turnkey Internet Inc.
+IP-ASN,40244
 // ISPCONNECTED CORP
 IP-ASN,398712
 // South Front Networks
@@ -1262,18 +1264,22 @@ IP-ASN,21886
 IP-ASN,21709
 // CyberCloud Professionals LLC
 IP-ASN,19969
+// 4 Less Communications, Inc.
+IP-ASN,16912
+// Ninja-IX Corporation
+IP-ASN,12233
 // Great Plains Network
 IP-ASN,11317
-// Global IP Networks INC
-IP-ASN,7819
 // Velocihost Inc.
 IP-ASN,63452
 // Single Digits, Inc.
 IP-ASN,63383
 // Community IX Holdings, Inc.
 IP-ASN,63221
-// Turnkey Internet Inc.
-IP-ASN,40244
+// iCastCenter
+IP-ASN,53767
+// Peoples Communications Inc.
+IP-ASN,40317
 // KIWI TELECOM
 IP-ASN,400926
 // CFH CABLE INC
@@ -1298,10 +1304,6 @@ IP-ASN,54290
 IP-ASN,54054
 // Telx
 IP-ASN,53939
-// Peoples Communications Inc.
-IP-ASN,40317
-// MACWEB
-IP-ASN,402960
 // NETASSIST LLC
 IP-ASN,398698
 // OARnet
@@ -1312,8 +1314,6 @@ IP-ASN,30012
 IP-ASN,26794
 // RingSquared
 IP-ASN,22702
-// Board of Elections in the City of New York
-IP-ASN,22422
 // Atlas Networks Corporation
 IP-ASN,21743
 // Nuvisions
@@ -1326,14 +1326,14 @@ IP-ASN,15238
 IP-ASN,15177
 // Internet Systems Consortium, Inc.
 IP-ASN,1280
-// Ninja-IX Corporation
-IP-ASN,12233
 // THRESHOLD COMMUNICATIONS,INC.
 IP-ASN,7752
 // Texas Department of Information Resources
 IP-ASN,6922
 // REV
 IP-ASN,5009
+// MACWEB
+IP-ASN,402960
 // luYs, Inc.
 IP-ASN,399284
 // Paxio Inc.
@@ -1342,8 +1342,12 @@ IP-ASN,36734
 IP-ASN,32478
 // Pal Communications LLC
 IP-ASN,26370
+// Pocketinet Communications, Inc
+IP-ASN,23265
 // SINAP-TIX, LLC
 IP-ASN,22911
+// Board of Elections in the City of New York
+IP-ASN,22422
 // Indiana University
 IP-ASN,19782
 // EGIHosting
@@ -1352,8 +1356,6 @@ IP-ASN,18779
 IP-ASN,15190
 // WireStar, Inc.
 IP-ASN,62646
-// iCastCenter
-IP-ASN,53767
 // Montana Internet Corporation
 IP-ASN,4043
 // 617A Corporation
@@ -1386,6 +1388,8 @@ IP-ASN,15280
 IP-ASN,13789
 // Twitter Inc.
 IP-ASN,13414
+// Breezeline
+IP-ASN,11776
 // United States Department of Defense (DoD)
 IP-ASN,668
 // Wobscale Technologies, LLC
@@ -1420,18 +1424,16 @@ IP-ASN,22299
 IP-ASN,21577
 // Seattle Public Library
 IP-ASN,21525
-// Criteo Corp.
-IP-ASN,19750
 // Richesin Engineering, LLC
 IP-ASN,18849
+// Currenex, Inc.
+IP-ASN,17088
 // NebraskaLink
 IP-ASN,16851
 // Riseup Networks
 IP-ASN,16652
 // SMARTCOM TELEPHONE, LLC
 IP-ASN,14860
-// Breezeline
-IP-ASN,11776
 // Scatter Creek InfoNet, Inc.
 IP-ASN,10973
 // Ivalua Inc.
@@ -1446,6 +1448,8 @@ IP-ASN,4136
 IP-ASN,40463
 // Gooseworks LLC
 IP-ASN,401441
+// LXXIX Project Lab LLC
+IP-ASN,397700
 // 46 Labs LLC
 IP-ASN,397654
 // doof.net
@@ -1462,12 +1466,10 @@ IP-ASN,30677
 IP-ASN,29886
 // Spirit Communications
 IP-ASN,27563
-// Login, Inc.
-IP-ASN,22772
+// Criteo Corp.
+IP-ASN,19750
 // Network Advisors, LLC
 IP-ASN,17303
-// Currenex, Inc.
-IP-ASN,17088
 // TPx Communications
 IP-ASN,14265
 // GVVME
@@ -1476,18 +1478,16 @@ IP-ASN,12186
 IP-ASN,12183
 // Sonic Telecom LLC
 IP-ASN,46375
-// LXXIX Project Lab LLC
-IP-ASN,397700
 // TSS Digital Services
 IP-ASN,3657
 // Stellar Association, LLC
 IP-ASN,36374
-// Atlantic Metro Communications II, Inc.
-IP-ASN,33597
 // Zenlayer Inc
 IP-ASN,29752
 // Internet Invest, Ltd.
 IP-ASN,25393
+// Login, Inc.
+IP-ASN,22772
 // BEN LOMAND RURAL TELEPHONE COOPERATIVE, INC.
 IP-ASN,21766
 // SpringNet
@@ -1500,6 +1500,8 @@ IP-ASN,6456
 IP-ASN,400699
 // Acreto
 IP-ASN,396298
+// Atlantic Metro Communications II, Inc.
+IP-ASN,33597
 // Etheric Networks, Inc.
 IP-ASN,30640
 // United States Department of Defense (DoD)
@@ -1538,6 +1540,8 @@ IP-ASN,26073
 IP-ASN,25956
 // Misaka Network, Inc.
 IP-ASN,23961
+// Foremost Telecommunications
+IP-ASN,23486
 // University of Maryland
 IP-ASN,10886
 // Chariton Valley Telephone Corporation
@@ -1560,10 +1564,6 @@ IP-ASN,396106
 IP-ASN,393442
 // Central Utah Telephone, Inc.
 IP-ASN,36103
-// Foremost Telecommunications
-IP-ASN,23486
-// Pocketinet Communications, Inc
-IP-ASN,23265
 // Charter Communications Inc
 IP-ASN,20231
 // HavenRacks Inc.
@@ -1590,6 +1590,8 @@ IP-ASN,46811
 IP-ASN,400474
 // Wire 3 LLC
 IP-ASN,400194
+// Trinity Network Solutions
+IP-ASN,398044
 // HomeWorks Connect
 IP-ASN,396905
 // Bridged Broadband, LLC
@@ -1628,14 +1630,18 @@ IP-ASN,19834
 IP-ASN,13359
 // Mountain West Technologies Corporation
 IP-ASN,10947
+// Dedicated.com
+IP-ASN,63018
+// VpsQuan L.L.C.
+IP-ASN,62468
 // CarverLink
 IP-ASN,55216
 // LR Communications, Inc.
 IP-ASN,55044
-// Trinity Network Solutions
-IP-ASN,398044
 // NYC Mesh Inc.
 IP-ASN,395853
+// 46 Labs LLC
+IP-ASN,395434
 // ARIN Operations
 IP-ASN,394018
 // COASTAL TELCO SERVICES, INC.
@@ -1666,22 +1672,26 @@ IP-ASN,10430
 IP-ASN,10352
 // Quantum Internet Services, Inc.
 IP-ASN,7055
-// Dedicated.com
-IP-ASN,63018
-// VpsQuan L.L.C.
-IP-ASN,62468
 // CableSouth Media III LLC
 IP-ASN,54804
 // Pathwayz Communications, Inc.
 IP-ASN,54650
+// Intelligent Technology Solutions, Inc.
+IP-ASN,54611
 // Ytel, Inc.
 IP-ASN,53591
-// 46 Labs LLC
-IP-ASN,395434
+// 3ds Communications LLC
+IP-ASN,396422
 // Brooklyn Fiber
 IP-ASN,394034
+// Board of Regents of the University System of Georgia
+IP-ASN,3479
 // Massachusetts Institute of Technology
 IP-ASN,3
+// Quality Technology Services, LLC
+IP-ASN,29748
+// CBTS Technology Solutions LLC
+IP-ASN,26804
 // GTT Americas, LLC
 IP-ASN,260
 // Sydney Morrison
@@ -1700,10 +1710,6 @@ IP-ASN,18615
 IP-ASN,11597
 // Iowa Communications Network
 IP-ASN,6122
-// Zillion Network Inc.
-IP-ASN,54801
-// Intelligent Technology Solutions, Inc.
-IP-ASN,54611
 // Watch Communications
 IP-ASN,46231
 // June Slater
@@ -1716,22 +1722,14 @@ IP-ASN,399503
 IP-ASN,399224
 // C Spire Fiber
 IP-ASN,396926
-// 3ds Communications LLC
-IP-ASN,396422
 // Whidbey Telephone Company
 IP-ASN,3853
-// Board of Regents of the University System of Georgia
-IP-ASN,3479
 // Belzoni Cable, LLC
 IP-ASN,33218
 // Liberally Network, LLC
 IP-ASN,32595
-// Quality Technology Services, LLC
-IP-ASN,29748
 // QCOL INC
 IP-ASN,26873
-// CBTS Technology Solutions LLC
-IP-ASN,26804
 // OnShore, Inc.
 IP-ASN,26068
 // VISA INTERNATIONAL SERVICE ASSOCIATION
@@ -1760,10 +1758,14 @@ IP-ASN,62844
 IP-ASN,62467
 // Anthem Broadband
 IP-ASN,55262
+// Zillion Network Inc.
+IP-ASN,54801
 // Local Connectivity Lab
 IP-ASN,54429
 // Intermax Networks
 IP-ASN,46353
+// SoundStack Technologies, LLC
+IP-ASN,40501
 // University of Illinois
 IP-ASN,40387
 // TAIPEI101 NETWORK LLC
@@ -1800,8 +1802,6 @@ IP-ASN,17143
 IP-ASN,17077
 // Zayo Bandwidth
 IP-ASN,15290
-// THERA NETWORKS
-IP-ASN,14619
 // IBOSS Inc.
 IP-ASN,137922
 // Arctic Fox Networks Inc
@@ -1814,8 +1814,6 @@ IP-ASN,54600
 IP-ASN,40913
 // PixelDeck Hosting, LLC
 IP-ASN,40536
-// SoundStack Technologies, LLC
-IP-ASN,40501
 // DR Fortress, LLC
 IP-ASN,40300
 // VERYBOOST INC
@@ -1830,6 +1828,8 @@ IP-ASN,399946
 IP-ASN,398448
 // Net Vision Communications, LLC
 IP-ASN,397732
+// Bank OZK
+IP-ASN,397600
 // Transformyx, Inc.
 IP-ASN,36730
 // Comcast Cable Communications, LLC
@@ -1854,6 +1854,8 @@ IP-ASN,19035
 IP-ASN,18647
 // Everywhere Wireless, LLC
 IP-ASN,17210
+// Gtek Computers LLC
+IP-ASN,16574
 // Granite Telecommunications LLC
 IP-ASN,16504
 // Vertical Computers
@@ -1866,16 +1868,20 @@ IP-ASN,63270
 IP-ASN,62809
 // Snark Holding Corp.
 IP-ASN,62787
+// Hillbilly Wireless INC.
+IP-ASN,62682
 // Fidium
 IP-ASN,5742
-// HYEHOST LLC
-IP-ASN,47272
 // Peninsula Fiber Network, LLC
 IP-ASN,46208
+// BICENTEL, LLC
+IP-ASN,40731
 // Cryoflesh Inc
 IP-ASN,398960
-// Bank OZK
-IP-ASN,397600
+// Point Broadband Fiber Holding, LLC
+IP-ASN,398337
+// MidSouth Fiber
+IP-ASN,398203
 // Emerald Onion
 IP-ASN,396507
 // Quality Technology Services, LLC
@@ -1888,6 +1894,8 @@ IP-ASN,30456
 IP-ASN,30174
 // Xandr Inc.
 IP-ASN,29990
+// Cameron Communications, LLC
+IP-ASN,26831
 // FireServe, LLC
 IP-ASN,25905
 // Hill Country Telephone Cooperative, Inc.
@@ -1896,16 +1904,14 @@ IP-ASN,23481
 IP-ASN,22653
 // BroadSoft, Inc.
 IP-ASN,21534
-// Voximplant, Inc.
-IP-ASN,206846
 // Google LLC
 IP-ASN,19527
 // Twin Lakes Telephone Cooperative Corporation
 IP-ASN,19331
 // Unitas Global
 IP-ASN,19024
-// Gtek Computers LLC
-IP-ASN,16574
+// THERA NETWORKS
+IP-ASN,14619
 // OSHEAN, Inc.
 IP-ASN,14325
 // PureVoltage Hosting Inc.
@@ -1922,14 +1928,12 @@ IP-ASN,7381
 IP-ASN,6364
 // Liberty Connect
 IP-ASN,63457
-// Hillbilly Wireless INC.
-IP-ASN,62682
 // inContact Inc.
 IP-ASN,6220
 // Bunny Communications
 IP-ASN,5065
-// Servers.com, Inc.
-IP-ASN,46786
+// Pittsburgh Supercomputing Center
+IP-ASN,5050
 // Rice University
 IP-ASN,4557
 // JMF Solutions, Inc
@@ -1938,10 +1942,6 @@ IP-ASN,40805
 IP-ASN,399331
 // Markley Network Services, LLC
 IP-ASN,398427
-// Point Broadband Fiber Holding, LLC
-IP-ASN,398337
-// MidSouth Fiber
-IP-ASN,398203
 // Resound Networks, LLC
 IP-ASN,395301
 // TAKE-TWO INTERACTIVE SOFTWARE, INC.
@@ -1950,22 +1950,24 @@ IP-ASN,394977
 IP-ASN,33661
 // DANGA INTERACTIVE
 IP-ASN,32150
-// Cameron Communications, LLC
-IP-ASN,26831
 // Cybernet1
 IP-ASN,21632
+// Voximplant, Inc.
+IP-ASN,206846
 // Sudjam, LLC
 IP-ASN,19740
+// GVEC.net, LLC
+IP-ASN,18859
 // Midwest Fiber Networks, LLC
 IP-ASN,18683
-// JANE STREET
-IP-ASN,14969
 // Juniper Networks, Inc.
 IP-ASN,14203
 // Jack Henry & Associates, Inc.
 IP-ASN,14010
 // Softcom Internet Communications, Inc.
 IP-ASN,13427
+// TULAROSA COMMUNICATIONS, INC.
+IP-ASN,11711
 // Atlantech Online, Inc.
 IP-ASN,7784
 // Com Net, Inc.
@@ -1980,16 +1982,18 @@ IP-ASN,54119
 IP-ASN,54048
 // SBA Edge, LLC
 IP-ASN,53264
-// Pittsburgh Supercomputing Center
-IP-ASN,5050
+// HYEHOST LLC
+IP-ASN,47272
 // Lamhosting LLC
 IP-ASN,46829
+// Servers.com, Inc.
+IP-ASN,46786
 // Southwest Arkansas Telephone Cooperative
 IP-ASN,46632
-// BICENTEL, LLC
-IP-ASN,40731
 // Key Cooperative
 IP-ASN,40350
+// iONLINE
+IP-ASN,401008
 // Nexstream
 IP-ASN,397952
 // HyperFiber
@@ -2000,20 +2004,14 @@ IP-ASN,27446
 IP-ASN,26792
 // Bough Limited
 IP-ASN,219082
-// Quad9
-IP-ASN,19281
-// GVEC.net, LLC
-IP-ASN,18859
 // NBCUniversal
 IP-ASN,17035
 // Concentrix CVG Corporation
 IP-ASN,15084
-// FirstLight Networks, LLC
-IP-ASN,14877
+// JANE STREET
+IP-ASN,14969
 // Nedelco Inc.
 IP-ASN,13765
-// TULAROSA COMMUNICATIONS, INC.
-IP-ASN,11711
 // Panhandle Telecommunications Systems, INC.
 IP-ASN,11067
 // Pure Storage, INC.
@@ -2024,12 +2022,14 @@ IP-ASN,54665
 IP-ASN,40916
 // AcenTek
 IP-ASN,40328
-// iONLINE
-IP-ASN,401008
+// Cloud 9 Wireless LLC
+IP-ASN,401694
 // MIBURA, INC.
 IP-ASN,400696
 // DigitalMonks LLC
 IP-ASN,400006
+// BNS
+IP-ASN,399521
 // Cobalt Ridge
 IP-ASN,398196
 // Board of Regents of the University System of Georgia
@@ -2048,12 +2048,16 @@ IP-ASN,25693
 IP-ASN,2386
 // SECURED SERVERS LLC
 IP-ASN,20454
+// Quad9
+IP-ASN,19281
 // Moody's Corp.
 IP-ASN,17350
 // TREND MICRO INCORPORATED
 IP-ASN,16880
-// LightWave Networks
-IP-ASN,12167
+// Northeast Texas Broadband, LLC
+IP-ASN,15054
+// FirstLight Networks, LLC
+IP-ASN,14877
 // Parallax Services LLC
 IP-ASN,11600
 // CISCO SYSTEMS, INC.
@@ -2072,12 +2076,8 @@ IP-ASN,46435
 IP-ASN,402479
 // United Telephone Company
 IP-ASN,40237
-// Cloud 9 Wireless LLC
-IP-ASN,401694
 // SaturnDotDev
 IP-ASN,401130
-// BNS
-IP-ASN,399521
 // H4Y Technologies LLC
 IP-ASN,397373
 // Central Virginia Services, INC
@@ -2094,6 +2094,8 @@ IP-ASN,36239
 IP-ASN,36001
 // Anthem Broadband
 IP-ASN,33037
+// Zayo Bandwidth
+IP-ASN,32703
 // CTI Fiber
 IP-ASN,32160
 // Dalton Utilities
@@ -2110,8 +2112,6 @@ IP-ASN,22764
 IP-ASN,20355
 // Menlo, Inc.
 IP-ASN,15188
-// Northeast Texas Broadband, LLC
-IP-ASN,15054
 // Waddell Solutions Group LLC
 IP-ASN,12243
 // Cal.net, Inc.
@@ -2126,8 +2126,6 @@ IP-ASN,10794
 IP-ASN,10302
 // US Signal Company, L.L.C.
 IP-ASN,8015
-// Sikla Tech Limited
-IP-ASN,7356
 // University of Hawaii
 IP-ASN,6360
 // GREYSTONE POWER CORPORATION, AN ELECTRIC MEMBERSHIP CORPORATION
@@ -2148,8 +2146,6 @@ IP-ASN,36243
 IP-ASN,36210
 // Muscatine Power and Water
 IP-ASN,33734
-// Zayo Bandwidth
-IP-ASN,32703
 // networkMaryland
 IP-ASN,27026
 // STiBaRC
@@ -2168,10 +2164,14 @@ IP-ASN,2044
 IP-ASN,18883
 // Indiana Higher Education Telecommunication System (IHETS)
 IP-ASN,1767
+// LightWave Networks
+IP-ASN,12167
 // Smithville Digital, LLC
 IP-ASN,11550
 // Internet Archive
 IP-ASN,7941
+// Sikla Tech Limited
+IP-ASN,7356
 // AirRabbit, LLC
 IP-ASN,63129
 // NeoNova Network Services, LLC
@@ -2230,6 +2230,8 @@ IP-ASN,12182
 IP-ASN,12179
 // MPInet
 IP-ASN,11749
+// Pioneer Long Distance Inc.
+IP-ASN,11650
 // Nvidia Corporation
 IP-ASN,11414
 // Digital Service Consultants
@@ -2242,6 +2244,8 @@ IP-ASN,54364
 IP-ASN,46784
 // WWLTH, Inc
 IP-ASN,46455
+// Oklahoma Office of Management & Enterprise Services
+IP-ASN,40628
 // Hennepin County
 IP-ASN,40382
 // Pierce Pepin Cooperative Services
@@ -2278,8 +2282,8 @@ IP-ASN,25715
 IP-ASN,25694
 // Net Innovation LLC
 IP-ASN,23865
-// KUDUCOM
-IP-ASN,22549
+// Namecheap, Inc.
+IP-ASN,22612
 // Trading Technologies Intl, Inc.
 IP-ASN,21734
 // RADISHCLOUD TECHNOLOGY LLC
@@ -2296,8 +2300,8 @@ IP-ASN,18880
 IP-ASN,13868
 // AllianceBernstein L.P.
 IP-ASN,13821
-// Pioneer Long Distance Inc.
-IP-ASN,11650
+// Verizon Business
+IP-ASN,1321
 // Bytefilter LLC
 IP-ASN,1002
 // Web2Objects LLC
@@ -2308,8 +2312,6 @@ IP-ASN,55293
 IP-ASN,54681
 // Input Output Flood LLC
 IP-ASN,53755
-// Oklahoma Office of Management & Enterprise Services
-IP-ASN,40628
 // Pandora Media, LLC
 IP-ASN,40428
 // Bullroar Telecom, Ltd.
@@ -2332,6 +2334,8 @@ IP-ASN,395359
 IP-ASN,394161
 // Essentia Health East
 IP-ASN,3789
+// University of Iowa
+IP-ASN,3676
 // Dell, Inc.
 IP-ASN,3614
 // Konceptio Data Services LLC
@@ -2350,8 +2354,6 @@ IP-ASN,26652
 IP-ASN,23879
 // NuCDN LLC
 IP-ASN,23393
-// Namecheap, Inc.
-IP-ASN,22612
 // Comcast Cable Communications, LLC
 IP-ASN,22258
 // Satcore LLC
@@ -2370,6 +2372,8 @@ IP-ASN,210
 IP-ASN,204957
 // Peace Communications LLC
 IP-ASN,20448
+// RFE/RL, INC.
+IP-ASN,202756
 // Equinix, Inc.
 IP-ASN,19930
 // NTT Global Data Centers Americas, INC.
@@ -2382,8 +2386,6 @@ IP-ASN,14114
 IP-ASN,13823
 // Millennium Partners, L.P.
 IP-ASN,13431
-// Verizon Business
-IP-ASN,1321
 // San Francisco Metropolitan Internet Exchange (SFMIX)
 IP-ASN,12276
 // Dell, Inc.
@@ -2426,8 +2428,6 @@ IP-ASN,394883
 IP-ASN,393954
 // Golden Belt Telephone
 IP-ASN,393796
-// University of Iowa
-IP-ASN,3676
 // Virtu Financial Operating LLC
 IP-ASN,36184
 // Park Hill School District
@@ -2450,8 +2450,6 @@ IP-ASN,26253
 IP-ASN,22071
 // Daystarr Communications
 IP-ASN,21527
-// RFE/RL, INC.
-IP-ASN,202756
 // UMASSNET
 IP-ASN,1968
 // Everfast Fiber Networks LLC
@@ -2502,10 +2500,14 @@ IP-ASN,394065
 IP-ASN,393552
 // Liquid Web, L.L.C
 IP-ASN,36444
+// Indatel Services, LLC
+IP-ASN,36280
 // Reynolds Cable, Inc
 IP-ASN,35871
 // auth-servers, LLC
 IP-ASN,35829
+// WiLine Networks Inc.
+IP-ASN,33544
 // AxcelX Technologies LLC
 IP-ASN,33083
 // Internap Holding LLC
@@ -2520,6 +2522,8 @@ IP-ASN,2731
 IP-ASN,23158
 // Los Nettos
 IP-ASN,226
+// KUDUCOM
+IP-ASN,22549
 // Analog Devices, Inc.
 IP-ASN,20258
 // KLA Corporation
@@ -2562,6 +2566,8 @@ IP-ASN,402931
 IP-ASN,40284
 // Voxology Carrier Services, Inc.
 IP-ASN,40165
+// Voxtelesys LLC
+IP-ASN,400011
 // Lightgig Communications LLC
 IP-ASN,397041
 // SPARKED HOST LLC
@@ -2572,12 +2578,8 @@ IP-ASN,396922
 IP-ASN,393775
 // TWO SIGMA INVESTMENTS, LP
 IP-ASN,36671
-// Indatel Services, LLC
-IP-ASN,36280
 // TekLinks, Inc.
 IP-ASN,33606
-// WiLine Networks Inc.
-IP-ASN,33544
 // Point Broadband Fiber Holding, LLC
 IP-ASN,26479
 // New Dream Network, LLC
@@ -2594,6 +2596,8 @@ IP-ASN,22283
 IP-ASN,21641
 // Joseph Rawlings trading as Virtnet.bond
 IP-ASN,214022
+// Tianyu-Zhu
+IP-ASN,206628
 // Metro Communications Company
 IP-ASN,19625
 // Nath Network & Telecom Inc
@@ -2618,6 +2622,8 @@ IP-ASN,13443
 IP-ASN,13333
 // Disney Streaming Services
 IP-ASN,11251
+// Level 3 Parent, LLC
+IP-ASN,1
 // Skywolf Technology LLC
 IP-ASN,7720
 // DataZone Networks LLC
@@ -2664,8 +2670,6 @@ IP-ASN,400679
 IP-ASN,400511
 // United Management Group, LLC
 IP-ASN,400510
-// Voxtelesys LLC
-IP-ASN,400011
 // 11 11 Systems, Inc
 IP-ASN,399589
 // Fritz Lab LLC
@@ -2764,8 +2768,6 @@ IP-ASN,11941
 IP-ASN,11228
 // Kentucky Regional Optical Network (KY-RON)
 IP-ASN,10437
-// Level 3 Parent, LLC
-IP-ASN,1
 // NovoServe LLC
 IP-ASN,939
 // The Board of Regents of the University of Nebraska
@@ -2932,6 +2934,8 @@ IP-ASN,11195
 IP-ASN,11178
 // JianyueLab
 IP-ASN,10977
+// Northwestern University
+IP-ASN,103
 // Ninja-IX Services LLC
 IP-ASN,894
 // HostUS
@@ -2980,6 +2984,8 @@ IP-ASN,401561
 IP-ASN,400701
 // Dobson Technologies - Transport and Telecom Solutions, LLC
 IP-ASN,400662
+// Prime Security Corp.
+IP-ASN,400618
 // TREPIC Networks LLC
 IP-ASN,399203
 // VPS House Technology Group LLC
@@ -2994,6 +3000,8 @@ IP-ASN,398335
 IP-ASN,397945
 // HOSTKEY
 IP-ASN,395839
+// NEW CCH, LLC
+IP-ASN,394901
 // Digital Network Access Communications, INC
 IP-ASN,393853
 // New Florence Telephone Company
@@ -3024,8 +3032,6 @@ IP-ASN,26685
 IP-ASN,26651
 // Priceline.com
 IP-ASN,23274
-// Acuity Technologies LLC
-IP-ASN,22915
 // Clear Rate Communications, Inc.
 IP-ASN,22438
 // HIPOINT TECHNOLOGY SERVICES, INC.
@@ -3034,8 +3040,6 @@ IP-ASN,21788
 IP-ASN,215595
 // The Bessemer Group, Inc.
 IP-ASN,21504
-// Tianyu-Zhu
-IP-ASN,206628
 // Clarity Telecom LLC
 IP-ASN,20412
 // AccessLine Communications Corp.
@@ -3082,10 +3086,6 @@ IP-ASN,13778
 IP-ASN,13739
 // INTERTECH CORPORATION
 IP-ASN,13659
-// DAVIDSON KEMPNER CAPITAL MANAGEMENT LP
-IP-ASN,13458
-// Rockwell Collins, Inc.
-IP-ASN,1341
 // Equinix, Inc.
 IP-ASN,12085
 // LakeNet LLC
@@ -3094,8 +3094,6 @@ IP-ASN,11910
 IP-ASN,11608
 // Fibercast Corporation
 IP-ASN,10367
-// Northwestern University
-IP-ASN,103
 // GNET INC.
 IP-ASN,9294
 // GREEN FLOID LLC
@@ -3152,8 +3150,6 @@ IP-ASN,40123
 IP-ASN,401214
 // HostPapa
 IP-ASN,40092
-// Prime Security Corp.
-IP-ASN,400618
 // Black Apple
 IP-ASN,400506
 // Cirrascale Cloud Services LLC
@@ -3188,8 +3184,6 @@ IP-ASN,395719
 IP-ASN,395584
 // Encore Technologies
 IP-ASN,395176
-// NEW CCH, LLC
-IP-ASN,394901
 // Eagle Eye Networks, Inc
 IP-ASN,394646
 // Fusion Voice and Data Corp.
@@ -3202,8 +3196,6 @@ IP-ASN,393423
 IP-ASN,393350
 // Circana LLC
 IP-ASN,393330
-// Anduril Industries, Inc.
-IP-ASN,393319
 // Megatel Netcom Corporation
 IP-ASN,393294
 // Summit Digital, INC.
@@ -3250,6 +3242,8 @@ IP-ASN,26344
 IP-ASN,25878
 // Team Cymru Inc.
 IP-ASN,23028
+// Acuity Technologies LLC
+IP-ASN,22915
 // LION RESOURCES, INC.
 IP-ASN,22808
 // Moore Capital Management
@@ -3260,6 +3254,8 @@ IP-ASN,22717
 IP-ASN,22646
 // Phonoscope, Inc.
 IP-ASN,22442
+// GNET INC.
+IP-ASN,22427
 // Western Digital Corporation
 IP-ASN,22332
 // GeoStar, LLC.
@@ -3318,6 +3314,10 @@ IP-ASN,13693
 IP-ASN,13692
 // AMERISOURCEBERGEN
 IP-ASN,13628
+// DAVIDSON KEMPNER CAPITAL MANAGEMENT LP
+IP-ASN,13458
+// Rockwell Collins, Inc.
+IP-ASN,1341
 // Salsgiver, Inc.
 IP-ASN,12087
 // New York University
@@ -3468,6 +3468,8 @@ IP-ASN,393717
 IP-ASN,393626
 // Consilio
 IP-ASN,393339
+// Anduril Industries, Inc.
+IP-ASN,393319
 // ARIN Operations
 IP-ASN,393220
 // CenturyLink Communications, LLC
@@ -3550,8 +3552,6 @@ IP-ASN,22787
 IP-ASN,22687
 // MVS Cloud Inc.
 IP-ASN,22585
-// GNET INC.
-IP-ASN,22427
 // Chicago Trading Company
 IP-ASN,22208
 // Sitel
@@ -3568,6 +3568,8 @@ IP-ASN,214036
 IP-ASN,206766
 // Garmin International, Inc.
 IP-ASN,203483
+// Millennium Telcom LLC
+IP-ASN,20135
 // Electric Power Research Institute
 IP-ASN,2003
 // Valley Telecommunications Company
@@ -3682,6 +3684,8 @@ IP-ASN,63410
 IP-ASN,63296
 // Twitter Inc.
 IP-ASN,63179
+// BEDGE CO LIMITED
+IP-ASN,63139
 // ADT LLC
 IP-ASN,62958
 // VELOCITY, A MANAGED SERVICES COMPANY
@@ -3768,6 +3772,8 @@ IP-ASN,400950
 IP-ASN,400941
 // Bullhorn Inc.
 IP-ASN,40089
+// AROSSCLOUD INC.
+IP-ASN,400619
 // EDGENAT CLOUD
 IP-ASN,400342
 // UPX US LLC
@@ -3818,6 +3824,8 @@ IP-ASN,393316
 IP-ASN,3738
 // MELALEUCA INC.
 IP-ASN,36819
+// Intrado Life & Safety, Inc.
+IP-ASN,36329
 // Delaware County Intermediate Unit
 IP-ASN,36253
 // Network Foundations LLC
@@ -3940,6 +3948,8 @@ IP-ASN,212336
 IP-ASN,209622
 // Pegasystems Inc.
 IP-ASN,204890
+// General Mills, Inc.
+IP-ASN,20478
 // HP Inc.
 IP-ASN,20464
 // First Financial Bank NA
@@ -3948,8 +3958,6 @@ IP-ASN,20203
 IP-ASN,20200
 // Vantiva USA Shared Services Inc.
 IP-ASN,20148
-// Millennium Telcom LLC
-IP-ASN,20135
 // Cutter Communications, Inc.
 IP-ASN,20042
 // H5 Data Centers
@@ -4016,8 +4024,6 @@ IP-ASN,14990
 IP-ASN,14956
 // THRESHOLD COMMUNICATIONS,INC.
 IP-ASN,14939
-// Infinitron Internet LLC
-IP-ASN,14447
 // Autodesk, Inc.
 IP-ASN,14398
 // i2 Technologies Inc.
@@ -4096,8 +4102,6 @@ IP-ASN,6363
 IP-ASN,63440
 // Blue Shield of California
 IP-ASN,63174
-// BEDGE CO LIMITED
-IP-ASN,63139
 // Churchill Downs Incorporated
 IP-ASN,63117
 // MADEALA TELECOM TECHNOLOGY INC
@@ -4220,8 +4224,6 @@ IP-ASN,402810
 IP-ASN,401725
 // GATEL NETWORK SOLUTION LLC
 IP-ASN,401534
-// ZINTER SOLUTION LLC
-IP-ASN,401513
 // MITCHELL PLASTICS
 IP-ASN,401215
 // LowPing LLC
@@ -4232,8 +4234,6 @@ IP-ASN,400909
 IP-ASN,400767
 // DOVETEL COMMUNICATIONS, LLC.
 IP-ASN,40076
-// AROSSCLOUD INC.
-IP-ASN,400619
 // Clair Global
 IP-ASN,400400
 // Zinus Inc
@@ -4376,8 +4376,6 @@ IP-ASN,36644
 IP-ASN,36464
 // Infobunker, L.L.C.
 IP-ASN,36436
-// Intrado Life & Safety, Inc.
-IP-ASN,36329
 // Akamai Technologies, Inc.
 IP-ASN,35994
 // MarquisNet
@@ -4462,6 +4460,8 @@ IP-ASN,27235
 IP-ASN,26881
 // Principal Financial Group, Inc.
 IP-ASN,26848
+// Fleetcor Technologies Operating Company, LLC
+IP-ASN,26845
 // Arizona Education Network Services Corporation
 IP-ASN,26795
 // Tampa General Hospital
@@ -4516,10 +4516,10 @@ IP-ASN,22747
 IP-ASN,22744
 // Dollar General Corporation
 IP-ASN,22688
-// Cologix Canada, Inc.
-IP-ASN,22619
 // ALENCO COMMUNICATIONS, INC
 IP-ASN,22598
+// Presidio Networked Solutions LLC
+IP-ASN,22511
 // PepsiCo, Inc.
 IP-ASN,22460
 // United States Cold Storage Inc.
@@ -4552,8 +4552,6 @@ IP-ASN,21595
 IP-ASN,21547
 // Internet Systems Consortium Inc.
 IP-ASN,205488
-// General Mills, Inc.
-IP-ASN,20478
 // Kamatera Inc
 IP-ASN,204548
 // Patelco Credit Union
@@ -4602,8 +4600,6 @@ IP-ASN,16803
 IP-ASN,16766
 // Tenneco Inc.
 IP-ASN,16761
-// Craw-Kan Telephone Cooperative Inc.
-IP-ASN,16717
 // Aristotle Internet Access
 IP-ASN,16715
 // N-able Technologies, Inc.
@@ -4636,6 +4632,8 @@ IP-ASN,14579
 IP-ASN,14525
 // ALORICA INC
 IP-ASN,14499
+// Infinitron Internet LLC
+IP-ASN,14447
 // LinkedIn Corporation
 IP-ASN,14413
 // Agri-Valley Services Corporation
@@ -4698,8 +4696,8 @@ IP-ASN,11475
 IP-ASN,11409
 // Williams College
 IP-ASN,11399
-// AccessATC
-IP-ASN,11240
+// TierPoint, LLC
+IP-ASN,11274
 // Roller Network LLC
 IP-ASN,11170
 // Cass Cable TV, Inc.
@@ -4748,8 +4746,6 @@ IP-ASN,7297
 IP-ASN,7227
 // Amazon.com, Inc.
 IP-ASN,7224
-// United States Department of Defense (DoD)
-IP-ASN,721
 // Leaseweb USA, Inc.
 IP-ASN,7203
 // Commonwealth University of Pennsylvania
@@ -4772,6 +4768,8 @@ IP-ASN,6468
 IP-ASN,64255
 // Charles River Operation
 IP-ASN,64249
+// HamWAN
+IP-ASN,63479
 // County of Monterey
 IP-ASN,63435
 // Terracon Consultants, Inc.
@@ -4818,8 +4816,6 @@ IP-ASN,6124
 IP-ASN,6099
 // Unisys Corporation
 IP-ASN,6072
-// ATOS IT Solutions and Services, Inc.
-IP-ASN,6
 // State University of New York at Stony Brook
 IP-ASN,5719
 // Latisys-Irvine, LLC
@@ -4850,8 +4846,6 @@ IP-ASN,54676
 IP-ASN,54646
 // Converted Networks LLC
 IP-ASN,54613
-// Athenahealth
-IP-ASN,54593
 // US Signal Company, L.L.C.
 IP-ASN,54519
 // CoreSpace, Inc.
@@ -5020,10 +5014,10 @@ IP-ASN,401776
 IP-ASN,401701
 // USABROAD INC.
 IP-ASN,40169
-// The Optimal Link Corporation
-IP-ASN,40156
 // Virtual Radiologic Corporation
 IP-ASN,40154
+// ZINTER SOLUTION LLC
+IP-ASN,401513
 // Together Computer, Inc.
 IP-ASN,401506
 // Namespace Labs
@@ -5134,8 +5128,6 @@ IP-ASN,396437
 IP-ASN,396432
 // The IMAGINE Group, LLC
 IP-ASN,396299
-// Teridion inc
-IP-ASN,396259
 // Honeywell International Inc.
 IP-ASN,396037
 // Leaseweb USA, Inc.
@@ -5184,8 +5176,6 @@ IP-ASN,394998
 IP-ASN,394893
 // American Lebanese Syrian Associated Charities, Inc.
 IP-ASN,394772
-// Horizon Telcom Inc.
-IP-ASN,394708
 // VCSVCS Inc
 IP-ASN,394620
 // InComm
@@ -5432,8 +5422,6 @@ IP-ASN,26955
 IP-ASN,26914
 // TrustComm, Inc.
 IP-ASN,26857
-// Fleetcor Technologies Operating Company, LLC
-IP-ASN,26845
 // Phillips County Telephone Company
 IP-ASN,26747
 // Inyo Networks
@@ -5538,12 +5526,12 @@ IP-ASN,22694
 IP-ASN,22663
 // Zayo Bandwidth
 IP-ASN,22637
+// Cologix Canada, Inc.
+IP-ASN,22619
 // Public Utility District No. 1 of Okanogan County
 IP-ASN,22608
 // Charter Communications LLC
 IP-ASN,22513
-// Presidio Networked Solutions LLC
-IP-ASN,22511
 // Castle Access Inc
 IP-ASN,22489
 // Electronic Arts, Inc.
@@ -5578,6 +5566,8 @@ IP-ASN,21763
 IP-ASN,21680
 // PR Newswire
 IP-ASN,21622
+// City of San Jose
+IP-ASN,21589
 // Iron Mountain Inc
 IP-ASN,21549
 // NOVVA INC
@@ -5722,6 +5712,8 @@ IP-ASN,16746
 IP-ASN,16733
 // Financial Industry Regulatory Authority, Inc.
 IP-ASN,16719
+// Craw-Kan Telephone Cooperative Inc.
+IP-ASN,16717
 // NP Tech
 IP-ASN,16698
 // mikes hard lemonade
@@ -5750,6 +5742,8 @@ IP-ASN,14743
 IP-ASN,14693
 // No-IP
 IP-ASN,14627
+// Hosting Solution Ltd.
+IP-ASN,14576
 // United Cooperative Services
 IP-ASN,1448
 // Broadridge Financial Solutions, Inc.
@@ -5824,8 +5818,6 @@ IP-ASN,12097
 IP-ASN,12075
 // ShawneeLink Corporation
 IP-ASN,12067
-// University of South Carolina
-IP-ASN,12005
 // National Oceanic and Atmospheric Administration
 IP-ASN,11956
 // Syracuse University
@@ -5876,8 +5868,8 @@ IP-ASN,11353
 IP-ASN,11278
 // National Bank Holdings Corporation
 IP-ASN,11275
-// TierPoint, LLC
-IP-ASN,11274
+// AccessATC
+IP-ASN,11240
 // LOS ANGELES COUNTY - INTERNAL SERVICESDIVISION
 IP-ASN,11188
 // COSTAR GROUP Inc.
@@ -5952,6 +5944,8 @@ IP-ASN,7328
 IP-ASN,7250
 // LanMinds, Inc.
 IP-ASN,7235
+// United States Department of Defense (DoD)
+IP-ASN,721
 // ISO New England Inc.
 IP-ASN,7153
 // Cologix, Inc
@@ -5984,8 +5978,6 @@ IP-ASN,64228
 IP-ASN,64224
 // Skynet
 IP-ASN,63483
-// HamWAN
-IP-ASN,63479
 // ServerFarm Realty
 IP-ASN,63442
 // LMAX USA Inc
@@ -6086,6 +6078,8 @@ IP-ASN,6074
 IP-ASN,60653
 // NETPLEX
 IP-ASN,6062
+// ATOS IT Solutions and Services, Inc.
+IP-ASN,6
 // University of North Texas
 IP-ASN,589
 // University of Massachusetts Medical School
@@ -6158,6 +6152,8 @@ IP-ASN,54661
 IP-ASN,54645
 // Massachusetts Green High Performance Computing Center, Inc
 IP-ASN,54617
+// Athenahealth
+IP-ASN,54593
 // Cooley LLP
 IP-ASN,54571
 // LUCILE SALTER PACKARD CHILDREN'S HOSPITAL AT STANFORD
@@ -6184,8 +6180,6 @@ IP-ASN,54082
 IP-ASN,54063
 // Wavetech Systems, LLC.
 IP-ASN,54045
-// Summit Solutions, LLC
-IP-ASN,54030
 // Varonis Systems, Inc.
 IP-ASN,54013
 // Swayzee Telephone Company, Inc.
@@ -6370,6 +6364,8 @@ IP-ASN,4155
 IP-ASN,41458
 // Kamatera Inc
 IP-ASN,41436
+// University of Pittsburgh
+IP-ASN,4130
 // JM Family Enterprises Inc.
 IP-ASN,40954
 // Project Babbage
@@ -6450,6 +6446,8 @@ IP-ASN,401707
 IP-ASN,401648
 // InnoWave Solution LLC
 IP-ASN,401588
+// The Optimal Link Corporation
+IP-ASN,40156
 // Osie
 IP-ASN,401541
 // Mullinax Ford
@@ -6760,6 +6758,10 @@ IP-ASN,396307
 IP-ASN,396296
 // Cincinnati Bell Technology Solutions
 IP-ASN,396285
+// Teridion inc
+IP-ASN,396259
+// WHITEFIBER HPC, INC.
+IP-ASN,396246
 // Umojo, Inc.
 IP-ASN,396188
 // My Digital Shield, Inc.
@@ -6868,12 +6870,16 @@ IP-ASN,394759
 IP-ASN,394740
 // NeoPollard Interactive LLC
 IP-ASN,394729
+// Horizon Telcom Inc.
+IP-ASN,394708
 // EssexTel, Inc.
 IP-ASN,394680
 // InComm
 IP-ASN,394610
 // Accenture Federal Services LLC
 IP-ASN,394575
+// Laminar Networks LLC
+IP-ASN,394489
 // Newaygo  County Regional Educational Service Agency
 IP-ASN,394446
 // Listrak
@@ -7150,8 +7156,6 @@ IP-ASN,32701
 IP-ASN,32688
 // TTI, Inc.
 IP-ASN,32672
-// SolarNetOne, Inc.
-IP-ASN,32639
 // FULL SERVICE NETWORK LP
 IP-ASN,32634
 // Global Companies LLC
@@ -7302,6 +7306,8 @@ IP-ASN,29873
 IP-ASN,29825
 // The Ogilvy Group, LLC
 IP-ASN,29805
+// Teliance Communications Inc
+IP-ASN,29788
 // Commerce Bank
 IP-ASN,29767
 // AMETEK Inc.
@@ -7524,6 +7530,8 @@ IP-ASN,23191
 IP-ASN,23171
 // HARRISONVILLE TELEPHONE
 IP-ASN,23155
+// Fluidstack Inc
+IP-ASN,23112
 // Michigan State University
 IP-ASN,231
 // CONVERGEONE HOLDINGS, INC.
@@ -7640,8 +7648,6 @@ IP-ASN,218036
 IP-ASN,21787
 // The Robert W. Woodruff Library of the Atlanta University Center, Inc.
 IP-ASN,21784
-// Harlan Community Television, Inc.
-IP-ASN,21779
 // Maxtel USA Corp
 IP-ASN,21711
 // New Jersey State Library
@@ -7654,8 +7660,6 @@ IP-ASN,216475
 IP-ASN,216093
 // GoodLeaf Hosting & Development LLC
 IP-ASN,216030
-// City of San Jose
-IP-ASN,21589
 // S.C. Johnson & Son, Inc.
 IP-ASN,21558
 // 101Netlink
@@ -7708,6 +7712,8 @@ IP-ASN,20314
 IP-ASN,20298
 // Flexential iNETu Corp.
 IP-ASN,20284
+// Beal Service Corporation
+IP-ASN,20236
 // HNTB CORPORATION
 IP-ASN,20234
 // Indian Wells Valley ISP
@@ -7790,6 +7796,8 @@ IP-ASN,19320
 IP-ASN,1929
 // aspStation, Inc.
 IP-ASN,19261
+// NEP Group, Inc.
+IP-ASN,19251
 // Midvale Telephone Exchange, Incorporated
 IP-ASN,19218
 // Revlon Consumer Products Corp.
@@ -7956,8 +7964,6 @@ IP-ASN,1640
 IP-ASN,1635
 // E SHELLS INC
 IP-ASN,1613
-// Enova International, Inc.
-IP-ASN,15346
 // AMERIPRISE FINANCIAL SERVICES, LLC
 IP-ASN,15343
 // DELTA DENTAL PLAN OF MICHIGAN
@@ -8008,8 +8014,6 @@ IP-ASN,14589
 IP-ASN,14586
 // CIFNet, Inc.
 IP-ASN,14585
-// Hosting Solution Ltd.
-IP-ASN,14576
 // Springs Hosting
 IP-ASN,14567
 // Pilot Travel Centers, LLC
@@ -8050,8 +8054,6 @@ IP-ASN,14290
 IP-ASN,142561
 // Stifel Nicolaus and Company  Incorporated
 IP-ASN,14226
-// Gotham Web Services, Inc.
-IP-ASN,14211
 // WANSecurity, Inc.
 IP-ASN,1421
 // FOX TELEVISION STATIONS, LLC
@@ -8166,8 +8168,6 @@ IP-ASN,12236
 IP-ASN,12226
 // RapidDSL & Wireless
 IP-ASN,12214
-// Thompson, Siegel & Walmsley LLC
-IP-ASN,12185
 // DATA AXLE, INC
 IP-ASN,12154
 // Discover Financial Services
@@ -8178,6 +8178,8 @@ IP-ASN,12024
 IP-ASN,12022
 // RTX Corporation
 IP-ASN,12007
+// University of South Carolina
+IP-ASN,12005
 // The College of William and Mary
 IP-ASN,11975
 // Pfizer Inc.
@@ -8568,6 +8570,8 @@ IP-ASN,62909
 IP-ASN,62905
 // American Honda Motor Company, Inc.
 IP-ASN,6289
+// Healthcare Management Administrators, Inc.
+IP-ASN,62889
 // BILLINGS CLINIC
 IP-ASN,62857
 // Prime-Line Products Company
@@ -8908,6 +8912,8 @@ IP-ASN,54053
 IP-ASN,54043
 // Davey Holdings LLC
 IP-ASN,54035
+// Summit Solutions, LLC
+IP-ASN,54030
 // Capella University
 IP-ASN,54025
 // FIX FLYER, LLC
@@ -9208,8 +9214,6 @@ IP-ASN,46286
 IP-ASN,46279
 // OhioHealth Corporation
 IP-ASN,46277
-// Apogee Telecom Inc.
-IP-ASN,46273
 // InfoHedge Technologies, LLC
 IP-ASN,46251
 // Acciona Energy North America Corporation
@@ -9266,8 +9270,6 @@ IP-ASN,4246
 IP-ASN,4211
 // The Iserv Company, LLC
 IP-ASN,4208
-// University of Pittsburgh
-IP-ASN,4130
 // City and County of Denver -  Denver International Airport
 IP-ASN,40959
 // Red Hat LLC
@@ -9324,6 +9326,8 @@ IP-ASN,40769
 IP-ASN,40761
 // ProTek Communications, LLC
 IP-ASN,40755
+// CarrierCOM LP
+IP-ASN,40748
 // One William Street Capital Management, L.P.
 IP-ASN,40719
 // LA WARD COMMUNICATIONS, INC.
@@ -9338,6 +9342,8 @@ IP-ASN,40666
 IP-ASN,40659
 // F Korbel & Bros Inc
 IP-ASN,40639
+// ROCKWELL AUTOMATION Inc.
+IP-ASN,40636
 // Sesame Workshop
 IP-ASN,40618
 // N2N Technologies, Inc.
@@ -9428,6 +9434,8 @@ IP-ASN,402495
 IP-ASN,40248
 // Bjerkerud, Inc.
 IP-ASN,402456
+// Nexstar Media Inc.
+IP-ASN,402427
 // Wisewave Information Technology CO., LTD
 IP-ASN,402390
 // Jostens
@@ -9522,8 +9530,6 @@ IP-ASN,401729
 IP-ASN,401718
 // Nebius Inc.
 IP-ASN,401712
-// BisectHosting
-IP-ASN,401678
 // Empire AI
 IP-ASN,401675
 // MRI Software
@@ -9632,8 +9638,6 @@ IP-ASN,400951
 IP-ASN,400944
 // WVVA.net Inc.
 IP-ASN,40091
-// Mino Network LLC
-IP-ASN,400906
 // SK Hynix Memory Solutions America Inc.
 IP-ASN,400900
 // Samsung Electronics America, Inc.
@@ -9784,6 +9788,8 @@ IP-ASN,399990
 IP-ASN,399989
 // Guardian Life Insurance Company Of America
 IP-ASN,39997
+// Jazz Basketball Investors LLC
+IP-ASN,399965
 // ANTEIL INC
 IP-ASN,399940
 // Mid-America Apartments, L.P.
@@ -9902,8 +9908,6 @@ IP-ASN,399299
 IP-ASN,399295
 // WEATHERTAP INCORPORATED
 IP-ASN,399288
-// MARY GREELEY MEDICAL CENTER
-IP-ASN,399270
 // Coosa Valley Technologies Inc
 IP-ASN,399268
 // Z Plus LLC
@@ -9928,6 +9932,8 @@ IP-ASN,399208
 IP-ASN,399193
 // City of Bloomington
 IP-ASN,399187
+// FICTIONPRESS INC.
+IP-ASN,399182
 // 4-County Electric Power Association
 IP-ASN,399143
 // Red Hat LLC
@@ -10046,6 +10052,8 @@ IP-ASN,398564
 IP-ASN,398537
 // Bank OZK
 IP-ASN,398498
+// TORC Robotics, Inc.
+IP-ASN,398476
 // Rose-Hulman Institute of Technology, Inc
 IP-ASN,398451
 // Cooperative Connection, LLC
@@ -10094,6 +10102,8 @@ IP-ASN,398195
 IP-ASN,398185
 // ONESOURCE VIRTUAL Inc.
 IP-ASN,398150
+// Vexus Fiber
+IP-ASN,398149
 // College of the Mainland
 IP-ASN,398147
 // ExodusPoint Capital Management, L.P.
@@ -10178,6 +10188,8 @@ IP-ASN,397697
 IP-ASN,397689
 // C1CX
 IP-ASN,397686
+// Red Rock Information Security, LLC
+IP-ASN,397678
 // Wyoming Wireless Internet
 IP-ASN,397672
 // University of Mary Washington
@@ -10252,8 +10264,6 @@ IP-ASN,397099
 IP-ASN,397098
 // Sony Interactive Entertainment LLC.
 IP-ASN,397077
-// CarolinaConnect Cooperative
-IP-ASN,397068
 // Bayfield Wireless
 IP-ASN,397064
 // Sun-Maid Growers of California
@@ -10356,8 +10366,6 @@ IP-ASN,396276
 IP-ASN,396274
 // Taft, Stettinius & Hollister, LLP
 IP-ASN,396267
-// WHITEFIBER HPC, INC.
-IP-ASN,396246
 // Unison Software, Inc
 IP-ASN,396241
 // In the Stix Broadband LLC
@@ -10490,6 +10498,8 @@ IP-ASN,395528
 IP-ASN,395513
 // GLOBALHOSTINGSOLUTIONS INC
 IP-ASN,395512
+// Hub66, Inc
+IP-ASN,395510
 // ComTec Cloud
 IP-ASN,395503
 // Radian Group, Inc
@@ -10536,8 +10546,6 @@ IP-ASN,395341
 IP-ASN,395337
 // MacStadium, Inc.
 IP-ASN,395336
-// Lackawanna College
-IP-ASN,395333
 // ginkoid LLC
 IP-ASN,395332
 // Cracker Barrel Old Country Store, Inc.
@@ -10708,6 +10716,8 @@ IP-ASN,394548
 IP-ASN,394540
 // Truwest Credit Union
 IP-ASN,394528
+// AdvoCare International, L.P.
+IP-ASN,394526
 // County of Napa MIS
 IP-ASN,394516
 // YMCA of the North
@@ -11238,6 +11248,8 @@ IP-ASN,33398
 IP-ASN,33395
 // Federal Home Loan Bank of Boston
 IP-ASN,33373
+// Spartan Stores Inc.
+IP-ASN,33372
 // Cincinnati Financial Corporation
 IP-ASN,33365
 // AE CORPORATE SERVICES CO
@@ -11360,6 +11372,8 @@ IP-ASN,32671
 IP-ASN,32666
 // GREEN MOUNTAIN COFFEE ROASTERS, INC.
 IP-ASN,32662
+// SolarNetOne, Inc.
+IP-ASN,32639
 // Schnuck Markets, Inc.
 IP-ASN,32619
 // Lyric Opera of Chicago
@@ -11408,8 +11422,6 @@ IP-ASN,32360
 IP-ASN,32355
 // SAKURA LTD.
 IP-ASN,32346
-// Big Network, Inc.
-IP-ASN,32313
 // ASHS
 IP-ASN,32309
 // Falck USA, Inc.
@@ -11498,8 +11510,6 @@ IP-ASN,31841
 IP-ASN,31835
 // Biz Net Technologies
 IP-ASN,31827
-// Micro Center
-IP-ASN,31826
 // City University of New York
 IP-ASN,31822
 // Progress Software Corporation
@@ -11588,8 +11598,6 @@ IP-ASN,30419
 IP-ASN,30415
 // Ellucian Company LP
 IP-ASN,30403
-// Jennison Associates LLC
-IP-ASN,30394
 // Imerys Pigments
 IP-ASN,30390
 // Avid Communications, LLC
@@ -11630,8 +11638,6 @@ IP-ASN,30200
 IP-ASN,30197
 // Hard Rock Hotel and Casino Atlantic City
 IP-ASN,30183
-// Point Broadband Fiber Holding, LLC
-IP-ASN,30177
 // BOSTON PROPERTIES LIMITED PARTNERSHIP
 IP-ASN,30140
 // Internet Systems Consortium, Inc.
@@ -11706,8 +11712,6 @@ IP-ASN,29833
 IP-ASN,29823
 // Woodforest National Bank
 IP-ASN,29813
-// Teliance Communications Inc
-IP-ASN,29788
 // DACS-IX
 IP-ASN,29785
 // DataChambers, LLC
@@ -12024,8 +12028,6 @@ IP-ASN,26006
 IP-ASN,25996
 // MedStar Health
 IP-ASN,25984
-// HOUSTON COMMUNITY COLLEGE SYSTEM
-IP-ASN,25977
 // OPEN ACCESS TECHNOLOGY INTERNATIONAL, INC.
 IP-ASN,25967
 // Coherent Inc.
@@ -12172,8 +12174,6 @@ IP-ASN,23162
 IP-ASN,23160
 // Doylestown Communications Inc
 IP-ASN,23141
-// Fluidstack Inc
-IP-ASN,23112
 // Thomson Reuters U.S. LLC
 IP-ASN,23109
 // AMERICAN TIRE DISTRIBUTORS, INC.
@@ -12262,6 +12262,8 @@ IP-ASN,22657
 IP-ASN,22647
 // UniGroup, INC
 IP-ASN,22621
+// The Board of Pensions of the Presbyterian Church (USA)
+IP-ASN,22620
 // Des Moines University
 IP-ASN,22607
 // Bonneville Power Administration
@@ -12408,10 +12410,10 @@ IP-ASN,218293
 IP-ASN,21811
 // International Truck and Engine Corp
 IP-ASN,21798
-// Ameren Corp.
-IP-ASN,21794
 // Red Hat, Inc.
 IP-ASN,21785
+// Harlan Community Television, Inc.
+IP-ASN,21779
 // CPOINT
 IP-ASN,21750
 // Hamline University
@@ -12546,8 +12548,6 @@ IP-ASN,20315
 IP-ASN,20311
 // StarTek USA, INC.
 IP-ASN,20308
-// SINCITY HOSTING LLC
-IP-ASN,202934
 // Broadridge Trading and Connectivity Solutions Inc.
 IP-ASN,20282
 // Webair Internet Development Company Inc.
@@ -12560,8 +12560,6 @@ IP-ASN,202521
 IP-ASN,2025
 // Northeast Ohio Network for Educational Technology
 IP-ASN,20238
-// Beal Service Corporation
-IP-ASN,20236
 // Mylan Pharmaceuticals Inc.
 IP-ASN,20235
 // Take-Two Interactive Software, Inc.
@@ -12750,12 +12748,10 @@ IP-ASN,19277
 IP-ASN,19273
 // Rochester Colo LLC
 IP-ASN,19272
-// NEP Group, Inc.
-IP-ASN,19251
+// NBCUniversal
+IP-ASN,19231
 // Centauri Communications
 IP-ASN,19214
-// Piedmont Rural Telephone Cooperative, Incorporated
-IP-ASN,19212
 // Grantham, Mayo, VanOtterloo & Co. LLC
 IP-ASN,19209
 // MEGLOBAL AMERICAS INC.
@@ -12998,6 +12994,8 @@ IP-ASN,16908
 IP-ASN,1689
 // H-E-B, LP
 IP-ASN,16886
+// Celltex Networks, LLC
+IP-ASN,16843
 // GLOBAL IT
 IP-ASN,16841
 // Directlink Technologies Corp.
@@ -13058,8 +13056,6 @@ IP-ASN,16498
 IP-ASN,16481
 // Colonial IU 20
 IP-ASN,16478
-// Colorcon Inc
-IP-ASN,1642
 // The Reynolds and Reynolds Company
 IP-ASN,16410
 // Linden Investors LP
@@ -13082,6 +13078,8 @@ IP-ASN,15951
 IP-ASN,15718
 // Citigroup Inc.
 IP-ASN,153595
+// Enova International, Inc.
+IP-ASN,15346
 // Concordia University, St. Paul
 IP-ASN,15336
 // Upward Broadband LLC
@@ -13124,6 +13122,8 @@ IP-ASN,15215
 IP-ASN,15213
 // CommVault Systems
 IP-ASN,15209
+// Convention Communications Provisioners, Inc.
+IP-ASN,15198
 // The Hibbert Group
 IP-ASN,15185
 // Advanced Cabling and Communications
@@ -13224,8 +13224,6 @@ IP-ASN,14616
 IP-ASN,14611
 // Cherry Capital Connection, LLC
 IP-ASN,14606
-// York College of Pennsylvania
-IP-ASN,14598
 // Trans-System inc.
 IP-ASN,14597
 // LiquidNet US LLC
@@ -13292,6 +13290,8 @@ IP-ASN,14239
 IP-ASN,14237
 // Tampnet Inc
 IP-ASN,14224
+// Gotham Web Services, Inc.
+IP-ASN,14211
 // Edgecast Inc.
 IP-ASN,14210
 // TeleTech Holdings, Inc
@@ -13342,6 +13342,8 @@ IP-ASN,13965
 IP-ASN,13959
 // Echostar Broadcasting Corporation
 IP-ASN,13955
+// MASONIC CHARITY FOUNDATION OF NEW JERSEY
+IP-ASN,13931
 // Proofpoint, Inc.
 IP-ASN,13916
 // Affiliated Monitoring, Inc.
@@ -13458,6 +13460,8 @@ IP-ASN,12253
 IP-ASN,1224
 // Oracle Corporation
 IP-ASN,1219
+// Thompson, Siegel & Walmsley LLC
+IP-ASN,12185
 // Oracle Corporation
 IP-ASN,1218
 // Unitas Global
@@ -14486,6 +14490,8 @@ IP-ASN,55261
 IP-ASN,55260
 // Transtelco Inc
 IP-ASN,55259
+// Strata Pointe Technologies LLC
+IP-ASN,55257
 // Active International
 IP-ASN,55252
 // TaxHawk, Inc.
@@ -14678,6 +14684,8 @@ IP-ASN,54705
 IP-ASN,54704
 // Altum Capital Management LLC
 IP-ASN,54698
+// Foothills Broadband, LLC
+IP-ASN,54696
 // AlphaSimplex Group, LLC
 IP-ASN,54693
 // GuideStone Financial Resources of the Southern Baptist Convention
@@ -14772,8 +14780,6 @@ IP-ASN,54501
 IP-ASN,54496
 // Bright Packet, Inc.
 IP-ASN,54491
-// VOX CONNECT INC
-IP-ASN,54476
 // City of Santa Cruz
 IP-ASN,54474
 // Androscoggin Valley Hospital
@@ -14928,6 +14934,8 @@ IP-ASN,54143
 IP-ASN,54131
 // MARC FISHER LLC
 IP-ASN,54120
+// 1010Data, Inc.
+IP-ASN,54114
 // Modulis
 IP-ASN,54110
 // InfoObjects Inc.
@@ -15272,6 +15280,8 @@ IP-ASN,52
 IP-ASN,51447
 // iNet Communications, LLC
 IP-ASN,5117
+// Prisma Health
+IP-ASN,511
 // The School District of Lee County
 IP-ASN,5101
 // Opus One Winery, LLC
@@ -15430,6 +15440,8 @@ IP-ASN,46828
 IP-ASN,46826
 // Littleton Regional Hospital
 IP-ASN,46820
+// Midwest Telecom of America, Inc
+IP-ASN,46817
 // London Computer Systems, Inc
 IP-ASN,46812
 // Pueblo of Santa Ana
@@ -15650,6 +15662,8 @@ IP-ASN,46287
 IP-ASN,46283
 // Penn Medicine
 IP-ASN,46274
+// Apogee Telecom Inc.
+IP-ASN,46273
 // San Diego Padres
 IP-ASN,46268
 // Marian University
@@ -15856,8 +15870,6 @@ IP-ASN,40762
 IP-ASN,40757
 // TVG Network
 IP-ASN,40752
-// CarrierCOM LP
-IP-ASN,40748
 // Owensboro Messenger Inquirer
 IP-ASN,40746
 // Coors Distributing Company
@@ -15916,8 +15928,6 @@ IP-ASN,40645
 IP-ASN,40642
 // MGW Telephone Company, Inc.
 IP-ASN,40641
-// ROCKWELL AUTOMATION Inc.
-IP-ASN,40636
 // Jefferson Community College
 IP-ASN,40625
 // Clark County, Nevada
@@ -16082,6 +16092,8 @@ IP-ASN,402937
 IP-ASN,402935
 // BENEDICTINE UNIVERSITY
 IP-ASN,40293
+// Disney Worldwide Services, Inc.
+IP-ASN,402921
 // Cintas Corporation
 IP-ASN,40292
 // S Anstey Tech LLC
@@ -16158,12 +16170,8 @@ IP-ASN,402643
 IP-ASN,402640
 // Bear Cloud Solutions, Inc.
 IP-ASN,40263
-// IDC Cube
-IP-ASN,402628
 // RootNet LLC
 IP-ASN,402611
-// Hyperforge Studios
-IP-ASN,402602
 // Blick Art Materials
 IP-ASN,402597
 // CyberHand, LLC
@@ -16184,6 +16192,8 @@ IP-ASN,40255
 IP-ASN,402547
 // UNIVERSAL HEALTH SERVICES
 IP-ASN,402531
+// Elysia Root L.C.
+IP-ASN,40253
 // DISTRIBUTION MANAGEMENT INC
 IP-ASN,402520
 // XPEERS INC
@@ -16210,8 +16220,6 @@ IP-ASN,402440
 IP-ASN,402438
 // Hox Point LLC
 IP-ASN,402430
-// Nexstar Media Inc.
-IP-ASN,402427
 // QOREXA LABS LLC
 IP-ASN,402425
 // FUTO Holdings Inc
@@ -16286,6 +16294,8 @@ IP-ASN,402213
 IP-ASN,402211
 // LaChollaNet
 IP-ASN,402210
+// Marion General Hospital, Inc.
+IP-ASN,402195
 // UInt8
 IP-ASN,402193
 // AANSys Network LLC
@@ -16328,8 +16338,6 @@ IP-ASN,402097
 IP-ASN,402096
 // WEBSEC
 IP-ASN,402092
-// AES Services LLC
-IP-ASN,402084
 // Monumental Sports & Entertainment
 IP-ASN,402077
 // Teachers' Retirement System of the City of New York
@@ -16360,8 +16368,6 @@ IP-ASN,401993
 IP-ASN,401990
 // Coherently Inc
 IP-ASN,401986
-// Bingham Memorial Hospital
-IP-ASN,401983
 // MATI
 IP-ASN,40198
 // Nexthop Systems Inc
@@ -16480,6 +16486,8 @@ IP-ASN,401693
 IP-ASN,401691
 // AM/NS Calvert LLC
 IP-ASN,401687
+// BisectHosting
+IP-ASN,401678
 // Harriman Utility Board
 IP-ASN,401674
 // Schiffrin & Barroway, LLP
@@ -16812,6 +16820,8 @@ IP-ASN,400923
 IP-ASN,400920
 // Videoport IPTV LLC
 IP-ASN,400908
+// Mino Network LLC
+IP-ASN,400906
 // Key Investment
 IP-ASN,400904
 // Gaylord National Resort & Convention Center
@@ -17128,8 +17138,6 @@ IP-ASN,400155
 IP-ASN,400153
 // City of Modesto
 IP-ASN,400147
-// Balance of Nature
-IP-ASN,400134
 // Reinbeck Telecommunications Utility
 IP-ASN,400132
 // AUSTIN ARENA COMPANY, LLC
@@ -17220,8 +17228,6 @@ IP-ASN,399974
 IP-ASN,399972
 // ARIN Routing Security
 IP-ASN,399970
-// Jazz Basketball Investors LLC
-IP-ASN,399965
 // Belmont University
 IP-ASN,399961
 // Queens County District Attorney's Office
@@ -17270,6 +17276,8 @@ IP-ASN,39987
 IP-ASN,399867
 // Cobaso, LLC.
 IP-ASN,399866
+// M2M Communicators Inc
+IP-ASN,399862
 // CEDAR RAPIDS COMMUNITY SCHOOL DISTRICT
 IP-ASN,399860
 // HDD Broadband Inc.
@@ -17552,6 +17560,8 @@ IP-ASN,399286
 IP-ASN,399282
 // BIVF Management Services, LLC
 IP-ASN,399271
+// MARY GREELEY MEDICAL CENTER
+IP-ASN,399270
 // Westgate Computers Data Center, LLC
 IP-ASN,399262
 // Fontana Unified School District
@@ -17596,8 +17606,6 @@ IP-ASN,399198
 IP-ASN,399185
 // Confederated Tribes of the Colville Reservation
 IP-ASN,399184
-// FICTIONPRESS INC.
-IP-ASN,399182
 // Sumo Capital LLC
 IP-ASN,399145
 // Randall County Sheriff's Office
@@ -17640,8 +17648,6 @@ IP-ASN,399054
 IP-ASN,399046
 // Puyallup Tribe of Indians
 IP-ASN,399043
-// Yancey Bros Co
-IP-ASN,399042
 // enfoTech & Consulting Inc.
 IP-ASN,399034
 // Cosner-Neipp Corporation
@@ -17828,8 +17834,6 @@ IP-ASN,398484
 IP-ASN,398483
 // Velo IT Group
 IP-ASN,398477
-// TORC Robotics, Inc.
-IP-ASN,398476
 // City of College Station
 IP-ASN,398474
 // Fox Thermal Instruments Inc
@@ -17982,8 +17986,6 @@ IP-ASN,398159
 IP-ASN,398158
 // LYLAB Technology Solutions, Inc.
 IP-ASN,398151
-// Vexus Fiber
-IP-ASN,398149
 // MOATiT, LLC
 IP-ASN,398148
 // Centurion Group, Inc.
@@ -18186,8 +18188,6 @@ IP-ASN,397694
 IP-ASN,397692
 // 1A Smart Start LLC
 IP-ASN,397690
-// Red Rock Information Security, LLC
-IP-ASN,397678
 // HostRound LLC
 IP-ASN,397666
 // Weidenhammer Systems Corp.
@@ -18436,6 +18436,8 @@ IP-ASN,397082
 IP-ASN,397080
 // Spanish Peaks Regional Health Center
 IP-ASN,397075
+// CarolinaConnect Cooperative
+IP-ASN,397068
 // VFOregon LLC
 IP-ASN,397067
 // New York University
@@ -18544,6 +18546,8 @@ IP-ASN,396841
 IP-ASN,396839
 // North Carolina State Education Assistance Authority
 IP-ASN,396837
+// LymeFiber
+IP-ASN,396836
 // The Charles Stark Draper Laboratory, Inc.
 IP-ASN,396835
 // Lasell University
@@ -18614,6 +18618,8 @@ IP-ASN,396440
 IP-ASN,396433
 // DCSTech, LLC
 IP-ASN,396418
+// KRAFT GROUP LLC
+IP-ASN,396409
 // City of Greensboro, NC
 IP-ASN,396408
 // Maryville University of St Louis
@@ -18646,8 +18652,6 @@ IP-ASN,396336
 IP-ASN,396335
 // SITEONE LANDSCAPE SUPPLY, LLC
 IP-ASN,396332
-// Watco Companies, LLC.
-IP-ASN,396326
 // Johnson Controls Federal Systems Inc.
 IP-ASN,396323
 // Peace Corps
@@ -18914,8 +18918,6 @@ IP-ASN,395813
 IP-ASN,395806
 // Grande Ronde Hospital, Inc.
 IP-ASN,395804
-// TBConsulting LLC
-IP-ASN,395802
 // Soundview Broadcasting, LLC
 IP-ASN,395799
 // SOUTHERN MARYLAND ELECTRIC COOPERATIVE INC
@@ -19072,8 +19074,6 @@ IP-ASN,395519
 IP-ASN,395516
 // NeoSystems LLC
 IP-ASN,395515
-// Hub66, Inc
-IP-ASN,395510
 // Redlands Community Hospital
 IP-ASN,395507
 // The Reed Institute
@@ -19120,8 +19120,6 @@ IP-ASN,395402
 IP-ASN,395398
 // Amentum Services, Inc.
 IP-ASN,395397
-// Indiana Tech
-IP-ASN,395395
 // xyTel LLC
 IP-ASN,395394
 // Fascet LLC
@@ -19144,6 +19142,8 @@ IP-ASN,395346
 IP-ASN,395342
 // Binary Defense Systems, LLC
 IP-ASN,395340
+// Lackawanna College
+IP-ASN,395333
 // New York Proton Management, LLC
 IP-ASN,395331
 // Triple B Corporation
@@ -19528,8 +19528,6 @@ IP-ASN,394534
 IP-ASN,394533
 // TECPRESSO INC.
 IP-ASN,394532
-// AdvoCare International, L.P.
-IP-ASN,394526
 // Gruve
 IP-ASN,394519
 // MillerKnoll, Inc.
@@ -19540,8 +19538,6 @@ IP-ASN,394511
 IP-ASN,394503
 // Dimensional Fund Advisors
 IP-ASN,394499
-// Laminar Networks LLC
-IP-ASN,394489
 // Doyle Security Systems, Inc.
 IP-ASN,394483
 // MCEC Fiber, Inc.
@@ -19746,8 +19742,6 @@ IP-ASN,393993
 IP-ASN,393991
 // Pittsburgh International Airport
 IP-ASN,393988
-// Johnson City Power Board
-IP-ASN,393986
 // Canopy Partners, LLC
 IP-ASN,393984
 // Wolverine Worldwide
@@ -19988,12 +19982,8 @@ IP-ASN,393514
 IP-ASN,393512
 // Centra Credit Union
 IP-ASN,393505
-// JCC
-IP-ASN,393501
 // Otava, LLC
 IP-ASN,393499
-// Moonlesshosting LLC
-IP-ASN,393498
 // OMNI HOTELS MANAGEMENT CORPORATION
 IP-ASN,393496
 // Underground Service Alert of Southern California
@@ -20082,8 +20072,6 @@ IP-ASN,393348
 IP-ASN,393342
 // Spokane County
 IP-ASN,393341
-// The University of Hartford
-IP-ASN,393337
 // Catalyst Host LLC
 IP-ASN,393336
 // McAllen Independent School District
@@ -20258,8 +20246,6 @@ IP-ASN,36719
 IP-ASN,36717
 // Morgan & Morgan, P.A.
 IP-ASN,36716
-// Apogee Telecom Inc.
-IP-ASN,36715
 // FIRST ACCEPTANCE INSURANCE COMPANY OF TENNESSEE, INC.
 IP-ASN,36711
 // SLAC National Accelerator Laboratory
@@ -20808,8 +20794,6 @@ IP-ASN,33381
 IP-ASN,33377
 // Castle Harlan
 IP-ASN,33376
-// Spartan Stores Inc.
-IP-ASN,33372
 // City of Riverside
 IP-ASN,33370
 // Visual Trading Systems, LLC
@@ -21224,6 +21208,8 @@ IP-ASN,32330
 IP-ASN,32325
 // NEWARK NET
 IP-ASN,32321
+// Big Network, Inc.
+IP-ASN,32313
 // Natus Medical Inc.
 IP-ASN,32304
 // Tucson Electric Power
@@ -21424,6 +21410,8 @@ IP-ASN,31847
 IP-ASN,31836
 // Murray-Calloway County Hospital
 IP-ASN,31830
+// Micro Center
+IP-ASN,31826
 // Starwood Vacation Ownership
 IP-ASN,31825
 // FlightSafety International
@@ -21582,6 +21570,8 @@ IP-ASN,30401
 IP-ASN,30399
 // SWEDISHAMERICAN HEALTH SYSTEM CORPORATION
 IP-ASN,30395
+// Jennison Associates LLC
+IP-ASN,30394
 // Perdue Farms Incorporated
 IP-ASN,30385
 // Guild Mortgage Company LLC
@@ -21654,6 +21644,8 @@ IP-ASN,30196
 IP-ASN,30188
 // Broward County
 IP-ASN,30187
+// Point Broadband Fiber Holding, LLC
+IP-ASN,30177
 // Citizens Bank, National Association
 IP-ASN,30172
 // Davenport University
@@ -22166,6 +22158,8 @@ IP-ASN,26649
 IP-ASN,26629
 // CollegeNET
 IP-ASN,26569
+// Pal Communications LLC
+IP-ASN,26566
 // Carleton College
 IP-ASN,26557
 // AbbVie, Inc.
@@ -22324,6 +22318,8 @@ IP-ASN,26148
 IP-ASN,26143
 // Light & Wonder, Inc.
 IP-ASN,26137
+// Netgain Technology, LLC
+IP-ASN,26135
 // RACC
 IP-ASN,26126
 // Union Power
@@ -22386,6 +22382,8 @@ IP-ASN,25985
 IP-ASN,25980
 // CITY OF MADISON
 IP-ASN,25979
+// HOUSTON COMMUNITY COLLEGE SYSTEM
+IP-ASN,25977
 // EXPEDIA, INC
 IP-ASN,25974
 // PacketExchange, Inc
@@ -22850,8 +22848,6 @@ IP-ASN,22633
 IP-ASN,22632
 // Fremont Bank
 IP-ASN,22624
-// The Board of Pensions of the Presbyterian Church (USA)
-IP-ASN,22620
 // Gannett Welsh & Kotler LLC
 IP-ASN,22618
 // Superior Court of California, County of Sacramento
@@ -22886,6 +22882,8 @@ IP-ASN,22531
 IP-ASN,22527
 // Atalanta Sosnoff Capital, LLC
 IP-ASN,22525
+// Spartanburg Steel Holdings, Inc
+IP-ASN,22524
 // United Launch Alliance, LLC
 IP-ASN,22522
 // MAW COMMUNICATIONS
@@ -23182,6 +23180,8 @@ IP-ASN,21820
 IP-ASN,21818
 // QuickMetal LLC
 IP-ASN,218100
+// AI Soyuz Inc.
+IP-ASN,218096
 // Aetherial Networks LLC
 IP-ASN,21807
 // National Fuel Gas Distribution Corporation
@@ -23190,6 +23190,8 @@ IP-ASN,21806
 IP-ASN,21799
 // WITHAM HOSPITAL
 IP-ASN,21796
+// Ameren Corp.
+IP-ASN,21794
 // Flagler Hospital, Inc
 IP-ASN,21792
 // ProxPanel LLC
@@ -23398,8 +23400,6 @@ IP-ASN,206070
 IP-ASN,206
 // Plus Creativo LLC
 IP-ASN,205940
-// HostZen LLC
-IP-ASN,205781
 // Support Servers LLC
 IP-ASN,205763
 // Tractorinfor LLC
@@ -23492,6 +23492,8 @@ IP-ASN,20306
 IP-ASN,203
 // EXPEDIA, INC
 IP-ASN,20296
+// SINCITY HOSTING LLC
+IP-ASN,202934
 // THE WESTERN UNION COMPANY
 IP-ASN,20293
 // Apoxy, Inc.
@@ -23862,10 +23864,12 @@ IP-ASN,19264
 IP-ASN,19247
 // Atlantic Coast Mortgage LLC
 IP-ASN,19243
-// NBCUniversal
-IP-ASN,19231
 // NSF'S NOIRLAB
 IP-ASN,19226
+// Ntegrated Solutions
+IP-ASN,19223
+// Piedmont Rural Telephone Cooperative, Incorporated
+IP-ASN,19212
 // SYNCHRONOSS TECHNOLOGIES
 IP-ASN,19210
 // Eastex Telephone Cooperative, Inc.
@@ -24294,6 +24298,8 @@ IP-ASN,1696
 IP-ASN,16958
 // Idaho Power Company
 IP-ASN,16957
+// Cattaraugus County
+IP-ASN,16956
 // Lightspeed Datalinks
 IP-ASN,16952
 // Penske Vehicle Services, Inc.
@@ -24338,8 +24344,6 @@ IP-ASN,16854
 IP-ASN,16848
 // High Point Networks
 IP-ASN,16846
-// Celltex Networks, LLC
-IP-ASN,16843
 // JetSet Networks
 IP-ASN,16840
 // Harlan Municipal Utilities
@@ -24588,8 +24592,6 @@ IP-ASN,15204
 IP-ASN,15199
 // Electronic Arts Inc.
 IP-ASN,151980
-// Convention Communications Provisioners, Inc.
-IP-ASN,15198
 // Electronic Arts Inc.
 IP-ASN,151975
 // Alhambra-Grantfork Telephone Company
@@ -24804,6 +24806,8 @@ IP-ASN,14617
 IP-ASN,14612
 // Ability Network Inc.
 IP-ASN,14603
+// York College of Pennsylvania
+IP-ASN,14598
 // Standard Process Inc.
 IP-ASN,14591
 // Desert Schools Federal Credit Union
@@ -25238,8 +25242,6 @@ IP-ASN,13543
 IP-ASN,135424
 // Siemens Industry Software Inc.
 IP-ASN,13541
-// Ning Interactive, Inc.
-IP-ASN,13535
 // Gooflare LLC
 IP-ASN,13527
 // GoNetSpeed
@@ -26432,8 +26434,6 @@ IP-ASN,62896
 IP-ASN,62892
 // Dream in Code LLC
 IP-ASN,62890
-// Healthcare Management Administrators, Inc.
-IP-ASN,62889
 // Saginaw County Community Mental Health Authority
 IP-ASN,62883
 // Mallinckrodt Enterprises LLC
@@ -26760,8 +26760,6 @@ IP-ASN,55269
 IP-ASN,55265
 // Atlantic Metro Communications II, Inc.
 IP-ASN,55264
-// Strata Pointe Technologies LLC
-IP-ASN,55257
 // Sage Publications, Inc.
 IP-ASN,55249
 // Xtracts, LLC
@@ -26970,8 +26968,6 @@ IP-ASN,54700
 IP-ASN,547
 // EverBank, N.A.
 IP-ASN,54697
-// Foothills Broadband, LLC
-IP-ASN,54696
 // iqlusion
 IP-ASN,54687
 // Central Florida Broadband
@@ -27054,6 +27050,8 @@ IP-ASN,54495
 IP-ASN,54493
 // CareFirst Management Company, LLC
 IP-ASN,54492
+// VOX CONNECT INC
+IP-ASN,54476
 // South Jersey Radiology Associates, P.A.
 IP-ASN,54472
 // Children's Hospital Medical Center of Akron
@@ -27182,8 +27180,6 @@ IP-ASN,54124
 IP-ASN,54121
 // Strom Holdings LLC
 IP-ASN,54116
-// 1010Data, Inc.
-IP-ASN,54114
 // 8-Wire LLC
 IP-ASN,54106
 // Fabulous Fiber LLC
@@ -27506,8 +27502,6 @@ IP-ASN,5180
 IP-ASN,518
 // United States Department of Defense (DoD)
 IP-ASN,5133
-// Prisma Health
-IP-ASN,511
 // Lightboard Realty
 IP-ASN,5096
 // ARKANSAS TECH UNIVERSITY
@@ -27688,8 +27682,6 @@ IP-ASN,46834
 IP-ASN,46827
 // Coldwater Board of Public Utilities
 IP-ASN,46825
-// Midwest Telecom of America, Inc
-IP-ASN,46817
 // County of Gloucester
 IP-ASN,46807
 // BlueCat Networks (USA) Inc.
@@ -28412,8 +28404,6 @@ IP-ASN,402939
 IP-ASN,402927
 // HUDGEN LLC
 IP-ASN,402922
-// Disney Worldwide Services, Inc.
-IP-ASN,402921
 // SuperSend
 IP-ASN,402918
 // Nienbo Corporation
@@ -28442,6 +28432,8 @@ IP-ASN,402853
 IP-ASN,402845
 // Global Path Luggage Supply LLC
 IP-ASN,402843
+// IronTrail Travel Luggage Group LLC
+IP-ASN,402840
 // Omobio Connect Incorporated
 IP-ASN,402837
 // primitive.dev
@@ -28544,6 +28536,8 @@ IP-ASN,402668
 IP-ASN,402667
 // Evergreen Horizon Outdoor Camping Gear LLC
 IP-ASN,402664
+// Atlas Premium Luggage Solutions LLC
+IP-ASN,402655
 // City of Laramie
 IP-ASN,402649
 // Classic Route Luggage Makers LLC
@@ -28558,6 +28552,8 @@ IP-ASN,402632
 IP-ASN,402631
 // TAIPEI101 NETWORK LLC
 IP-ASN,402629
+// IDC Cube
+IP-ASN,402628
 // Offline Software Solutions LLC
 IP-ASN,402622
 // Inteloc LLC
@@ -28568,6 +28564,8 @@ IP-ASN,402618
 IP-ASN,402604
 // Southwestern College
 IP-ASN,402603
+// Hyperforge Studios
+IP-ASN,402602
 // ABC FAST SERVICE LLC
 IP-ASN,402592
 // Commure Inc.
@@ -28598,8 +28596,6 @@ IP-ASN,402537
 IP-ASN,402535
 // Felware
 IP-ASN,402530
-// Elysia Root L.C.
-IP-ASN,40253
 // 42NET LLC
 IP-ASN,402529
 // Glintweaver Tech LLC
@@ -28788,8 +28784,6 @@ IP-ASN,402201
 IP-ASN,402197
 // Ajax Networks, LLC
 IP-ASN,402196
-// Marion General Hospital, Inc.
-IP-ASN,402195
 // SeroWeb LLC
 IP-ASN,402186
 // One15 LLC
@@ -28860,6 +28854,8 @@ IP-ASN,402094
 IP-ASN,402091
 // 10990 W. Highlander Rd. LLC
 IP-ASN,402090
+// AES Services LLC
+IP-ASN,402084
 // G.L. Homes of Florida Corporation
 IP-ASN,40208
 // Canon Medical Systems USA, Inc.
@@ -28906,6 +28902,8 @@ IP-ASN,40199
 IP-ASN,401987
 // Family Dollar
 IP-ASN,401985
+// Bingham Memorial Hospital
+IP-ASN,401983
 // Intrepid Network Group
 IP-ASN,401978
 // Sierra Nevada Communications
@@ -29226,6 +29224,10 @@ IP-ASN,401378
 IP-ASN,401377
 // Nyecom Teleservices
 IP-ASN,401375
+// Sidus Group, LLC
+IP-ASN,401374
+// Sidus Group, LLC
+IP-ASN,401373
 // Deep To One Inc
 IP-ASN,401371
 // CALYX NETWORKS
@@ -29862,6 +29864,8 @@ IP-ASN,400145
 IP-ASN,400142
 // Pattersonville Telephone Co
 IP-ASN,400141
+// Balance of Nature
+IP-ASN,400134
 // QCR Holdings, Inc.
 IP-ASN,400131
 // Cardinal Logistics Management Corporation
@@ -30396,6 +30400,8 @@ IP-ASN,399056
 IP-ASN,399051
 // Rowan-Cabarrus Community College
 IP-ASN,399050
+// Yancey Bros Co
+IP-ASN,399042
 // Meadowbrook, Inc.
 IP-ASN,399028
 // Bowen Engineering Corporation
@@ -31316,8 +31322,6 @@ IP-ASN,396853
 IP-ASN,396847
 // William Raveis Real Estate, Incorporated.
 IP-ASN,396844
-// LymeFiber
-IP-ASN,396836
 // VeriSign Global Registry Services
 IP-ASN,396766
 // VeriSign Global Registry Services
@@ -31552,8 +31556,6 @@ IP-ASN,396415
 IP-ASN,396412
 // Code 42 Software
 IP-ASN,396410
-// KRAFT GROUP LLC
-IP-ASN,396409
 // MobileJam
 IP-ASN,396407
 // Anderson Hospital
@@ -31590,6 +31592,8 @@ IP-ASN,396334
 IP-ASN,396333
 // Buckeye IT Services LLC
 IP-ASN,396327
+// Watco Companies, LLC.
+IP-ASN,396326
 // Fanatics, INC
 IP-ASN,396321
 // Compunet, Inc.
@@ -31798,6 +31802,8 @@ IP-ASN,395812
 IP-ASN,395809
 // Jet Communications, LLC
 IP-ASN,395808
+// TBConsulting LLC
+IP-ASN,395802
 // JEFFERSON COUNTY PUD NO. 1
 IP-ASN,395800
 // Holyoke Public Schools
@@ -31936,6 +31942,8 @@ IP-ASN,395401
 IP-ASN,3954
 // Alert Alarm Hawaii
 IP-ASN,395396
+// Indiana Tech
+IP-ASN,395395
 // Morley Companies Incorporated
 IP-ASN,395393
 // ICS
@@ -32454,6 +32462,8 @@ IP-ASN,393999
 IP-ASN,393998
 // Town of Brookhaven
 IP-ASN,393992
+// Johnson City Power Board
+IP-ASN,393986
 // Freedom Financial Network, LLC.
 IP-ASN,393985
 // WideOrbit LLC
@@ -32642,8 +32652,12 @@ IP-ASN,393510
 IP-ASN,393508
 // Zenlayer Inc
 IP-ASN,393502
+// JCC
+IP-ASN,393501
 // Eastern Washington University
 IP-ASN,3935
+// Moonlesshosting LLC
+IP-ASN,393498
 // Lotte Biologics USA, LLC
 IP-ASN,393493
 // CVR Services, LLC
@@ -32718,6 +32732,8 @@ IP-ASN,39335
 IP-ASN,393347
 // Helion Technologies, Inc
 IP-ASN,393344
+// The University of Hartford
+IP-ASN,393337
 // Camden City School District
 IP-ASN,393334
 // Epic Games Inc.
@@ -32878,6 +32894,8 @@ IP-ASN,36737
 IP-ASN,36733
 // Two-Way Radio Service, Inc.
 IP-ASN,36720
+// Apogee Telecom Inc.
+IP-ASN,36715
 // Colorado School of Mines
 IP-ASN,36704
 // Colorado State University
@@ -34750,8 +34768,6 @@ IP-ASN,26587
 IP-ASN,26578
 // Webhiway Communications LLC
 IP-ASN,26576
-// Pal Communications LLC
-IP-ASN,26566
 // Town of New Canaan
 IP-ASN,26564
 // Freewheel Media Inc.
@@ -34896,8 +34912,6 @@ IP-ASN,26157
 IP-ASN,26147
 // Fiserv Solutions, LLC
 IP-ASN,26144
-// Netgain Technology, LLC
-IP-ASN,26135
 // Harley-Davidson, Inc.
 IP-ASN,26131
 // Sunset Las Palmas Entertainment Properties, LLC
@@ -35460,8 +35474,6 @@ IP-ASN,22536
 IP-ASN,22535
 // ITC Holdings Corp
 IP-ASN,22526
-// Spartanburg Steel Holdings, Inc
-IP-ASN,22524
 // State of NM Administrative Office of the Courts
 IP-ASN,22523
 // LORETTO COMMUNICATION SERVICES, INC.
@@ -35742,6 +35754,8 @@ IP-ASN,21800
 IP-ASN,21795
 // HUNTSVILLE MEMORIAL HOSPITAL
 IP-ASN,21791
+// Next Networks Inc.
+IP-ASN,217908
 // GRIFFITH FOODS INC.
 IP-ASN,21780
 // Dimension Data North America, Inc.
@@ -35868,7 +35882,7 @@ IP-ASN,213912
 IP-ASN,213801
 // Eric Johnson
 IP-ASN,213510
-// SERVITRO LTD
+// Cyvra LLC
 IP-ASN,213495
 // Netomat LLC
 IP-ASN,213370
@@ -35946,6 +35960,8 @@ IP-ASN,206226
 IP-ASN,206100
 // Global Network Point LLC
 IP-ASN,205958
+// HostZen LLC
+IP-ASN,205781
 // Seamus Caveney
 IP-ASN,205602
 // Hostigger INC.
@@ -36440,8 +36456,6 @@ IP-ASN,19245
 IP-ASN,19237
 // IMVU, Inc
 IP-ASN,19225
-// Ntegrated Solutions
-IP-ASN,19223
 // IVY Tech Community College of Indiana
 IP-ASN,19217
 // HostingYard LLC
@@ -36946,8 +36960,6 @@ IP-ASN,16971
 IP-ASN,16969
 // AT&T Enterprises, LLC
 IP-ASN,16961
-// Cattaraugus County
-IP-ASN,16956
 // Advantas Internet Solutions
 IP-ASN,16933
 // RTX Corporation
@@ -37112,6 +37124,8 @@ IP-ASN,1643
 IP-ASN,16429
 // Mirae Asset Securities (USA) Inc.
 IP-ASN,16427
+// Colorcon Inc
+IP-ASN,1642
 // Capital One Financial Corporation
 IP-ASN,16419
 // National Laboratory of the Rockies
@@ -37696,8 +37710,6 @@ IP-ASN,13951
 IP-ASN,13940
 // Southwest Texas Junior College
 IP-ASN,13939
-// MASONIC CHARITY FOUNDATION OF NEW JERSEY
-IP-ASN,13931
 // The Children's Mercy Hospital
 IP-ASN,13930
 // IT Right, Inc
@@ -37832,6 +37844,8 @@ IP-ASN,13547
 IP-ASN,135402
 // Mega Colocation, Inc.
 IP-ASN,13537
+// Ning Interactive, Inc.
+IP-ASN,13535
 // Need To Know News, LLC
 IP-ASN,13532
 // Palm Beach Atlantic University
@@ -38160,7 +38174,7 @@ IP-ASN,11548
 IP-ASN,11546
 // Research Triangle Institute
 IP-ASN,11540
-// Xproxies
+// NovaBroadband LLC
 IP-ASN,11527
 // JPMorgan Chase & Co.
 IP-ASN,11496
@@ -38654,6 +38668,8 @@ IP-ASN,403037
 IP-ASN,403025
 // Hop179 LLC
 IP-ASN,403024
+// MODULAR DATA MACHINES LLC
+IP-ASN,402982
 // SPUZE LLC
 IP-ASN,402946
 // Vosmet Technologies LLC
@@ -39032,8 +39048,6 @@ IP-ASN,218033
 IP-ASN,218003
 // Timothy Nelson
 IP-ASN,217955
-// Next Networks Inc.
-IP-ASN,217908
 // Juncheng Cao
 IP-ASN,217892
 // HP Inc.

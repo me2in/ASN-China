@@ -1,5 +1,5 @@
 // ASN Information in China. (https://github.com/missuo/ASN-China)
-// Last Updated: UTC 2026-12-08 04:48:57
+// Last Updated: UTC 2026-12-10 06:06:04
 // Made by Vincent, All rights reserved.
 
 // Zhejiang Taobao Network Co.,Ltd
@@ -46,12 +46,12 @@ IP-ASN,17621
 IP-ASN,24400
 // Zhejiang Aiyun Network Technology Co Ltd
 IP-ASN,142111
+// China Mobile communications corporation
+IP-ASN,56040
 // Yaoheng Digital (Shanghai) Technology Co., Ltd.
 IP-ASN,202782
 // Computer Network Information Center of Chinese Academy of Sciences (CNIC-CAS)
 IP-ASN,7497
-// China Mobile communications corporation
-IP-ASN,56040
 // China Broadcasting Network Co., Ltd
 IP-ASN,146788
 // ZTE Corporation
@@ -60,10 +60,10 @@ IP-ASN,135426
 IP-ASN,137753
 // UNION FU WAH DIGITAL TECHNOLOGY LIMITED
 IP-ASN,134578
-// Tianhai InfoTech
-IP-ASN,4842
 // Shanghai ruisu network technology co.,LTD
 IP-ASN,58879
+// Tianhai InfoTech
+IP-ASN,4842
 // SiChuan XunYou Network Technologe Limit, co
 IP-ASN,146834
 // China Netcom Backbone
@@ -90,10 +90,10 @@ IP-ASN,55990
 IP-ASN,4811
 // Beijing Volcano Engine Technology Co., Ltd.
 IP-ASN,137718
-// CHINANET Guangdong province network
-IP-ASN,58466
 // Beijing Baidu Netcom Science and Technology Co., Ltd.
 IP-ASN,38365
+// CHINANET Guangdong province network
+IP-ASN,58466
 // Fan Zhang
 IP-ASN,209294
 // Guangzhou navigation information technology co., LTD
@@ -124,6 +124,8 @@ IP-ASN,56041
 IP-ASN,45079
 // Trans-Eurasia Information Network (TEIN2) - North
 IP-ASN,24489
+// Wen ZhangYu
+IP-ASN,201674
 // TermRat Network Limited
 IP-ASN,154648
 // Beijing FibrLINK Networks Co.,Ltd.
@@ -178,8 +180,6 @@ IP-ASN,23844
 IP-ASN,23650
 // Yijia Xu
 IP-ASN,210352
-// Wen ZhangYu
-IP-ASN,201674
 // China Unicom Guangzhou network
 IP-ASN,17622
 // 21Vianet.Co.,Ltd
@@ -222,6 +222,8 @@ IP-ASN,38019
 IP-ASN,37965
 // Jiang Songyang
 IP-ASN,219289
+// Hangzhou Yingyun Network Technology Co., Ltd.
+IP-ASN,204211
 // Aiyun (HK) Network
 IP-ASN,152672
 // China Telecom
@@ -288,8 +290,6 @@ IP-ASN,23771
 IP-ASN,219300
 // ZiMo Wang
 IP-ASN,219210
-// Hangzhou Yingyun Network Technology Co., Ltd.
-IP-ASN,204211
 // SHIZHENG NIE
 IP-ASN,199392
 // State Power Information Net
@@ -426,6 +426,8 @@ IP-ASN,38057
 IP-ASN,37969
 // 3rd Floor, Wenbo Building, No.A2 Gaoyuan Street,
 IP-ASN,37942
+// Hebei Mobile Communication Company Limited
+IP-ASN,24547
 // Jia No.8, North Lishi Road, Xicheng Dist.Beijing, China
 IP-ASN,24430
 // Freecomm Corporation
@@ -476,8 +478,6 @@ IP-ASN,17739
 IP-ASN,17638
 // Hunan Moming Network Technology Co., Ltd.
 IP-ASN,155103
-// Argsment Limited
-IP-ASN,155102
 // Tenonet (Hangzhou) Co Ltd
 IP-ASN,153725
 // Henan Angran Cloud Computing Technology Co. Ltd
@@ -556,6 +556,8 @@ IP-ASN,133119
 IP-ASN,132225
 // Beijing Foreign Studies University
 IP-ASN,131578
+// Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd
+IP-ASN,131539
 // Jinhua Weian InfoTech Co., Ltd
 IP-ASN,131516
 // CHINATELECOM Hubei province Shengji 5G network
@@ -654,8 +656,6 @@ IP-ASN,38027
 IP-ASN,37970
 // China eGovNet Information Center
 IP-ASN,37937
-// Hebei Mobile Communication Company Limited
-IP-ASN,24547
 // CERNET2 IX at Northeast University
 IP-ASN,24369
 // CERNET2 IX at Shandong University
@@ -702,6 +702,8 @@ IP-ASN,17897
 IP-ASN,17816
 // ASN for Shandong Provincial Net of CT
 IP-ASN,17633
+// Argsment Limited
+IP-ASN,155102
 // Fredyun Network
 IP-ASN,154402
 // NiuNiu IDC
@@ -942,8 +944,6 @@ IP-ASN,131568
 IP-ASN,131562
 // Wal-mart (China) Investment Co., Ltd.
 IP-ASN,131558
-// Ningbo Zhuo Zhi Innovation Network Technology Co., Ltd
-IP-ASN,131539
 // Shanghai Great Wall Broadband Network Service Co., Ltd.
 IP-ASN,131536
 // Hisense
@@ -1208,6 +1208,8 @@ IP-ASN,151295
 IP-ASN,151284
 // China Broadcast Network International Co.,Ltd
 IP-ASN,151277
+// SHENZHEN QIYUE STAR TECHNOLOGY CO.,
+IP-ASN,151264
 // Citigroup Services and Technology (China) Limited
 IP-ASN,151257
 // Beijing Sanwang Fusion Technology Co., Ltd
