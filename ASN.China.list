@@ -1,5 +1,5 @@
 // ASN Information in China. (https://github.com/missuo/ASN-China)
-// Last Updated: UTC 2026-12-18 20:19:10
+// Last Updated: UTC 2026-12-21 22:50:33
 // Made by Vincent, All rights reserved.
 
 // Zhejiang Taobao Network Co.,Ltd
@@ -74,20 +74,20 @@ IP-ASN,140633
 IP-ASN,45090
 // Yifu Yu
 IP-ASN,44421
-// SiChuan XunYou Network Technologe Limit, co
-IP-ASN,146834
 // Trans-Eurasia Information Network (TEIN2) - SG
 IP-ASN,24490
 // IDC, China Telecommunications Corporation
 IP-ASN,23724
-// Huawei Cloud Service data center
-IP-ASN,55990
 // Shuangyu Communications Technology Co., Limited
 IP-ASN,137995
-// China Telecom (Group)
-IP-ASN,4811
+// Huawei Cloud Service data center
+IP-ASN,55990
 // CYPRESS TELECOM (CHINA) LIMITED
 IP-ASN,55996
+// China Telecom (Group)
+IP-ASN,4811
+// SiChuan XunYou Network Technologe Limit, co
+IP-ASN,146834
 // Beijing Volcano Engine Technology Co., Ltd.
 IP-ASN,137718
 // China Mobile communications corporation
@@ -108,14 +108,14 @@ IP-ASN,24151
 IP-ASN,10212
 // China TieTong Telecommunications Corporation
 IP-ASN,24138
+// YU WANG
+IP-ASN,218985
 // China Unicom Guangdong IP network
 IP-ASN,136958
 // CHINANET SiChuan Telecom Internet Data Center
 IP-ASN,38283
 // Trans-Eurasia Information Network (TEIN2) - North
 IP-ASN,24489
-// YU WANG
-IP-ASN,218985
 // Changgong Zhang
 IP-ASN,212237
 // CHINANET Guangdong province Shenzhen MAN network
@@ -132,6 +132,8 @@ IP-ASN,212532
 IP-ASN,154648
 // China Construction Bank
 IP-ASN,137735
+// Tencent Cloud Computing (Beijing) Co., Ltd
+IP-ASN,133478
 // Beijing FibrLINK Networks Co.,Ltd.
 IP-ASN,9814
 // SHENZHEN NOVA TECHNOLOGIES DEVELOPMENT.,LTD.
@@ -184,6 +186,8 @@ IP-ASN,23650
 IP-ASN,219289
 // Yijia Xu
 IP-ASN,210352
+// Hangzhou Yingyun Network Technology Co., Ltd.
+IP-ASN,204211
 // Wen ZhangYu
 IP-ASN,201674
 // China Unicom Guangzhou network
@@ -198,8 +202,6 @@ IP-ASN,136237
 IP-ASN,135671
 // CHINANET Guangdong province Guangzhou MAN network
 IP-ASN,134773
-// NewMedia Express Pte Ltd
-IP-ASN,133219
 // Beijing Jingdong 360 Degree E-commerce Co., Ltd.
 IP-ASN,131486
 // Oriental Cable Network Co., Ltd.
@@ -208,8 +210,6 @@ IP-ASN,9812
 IP-ASN,9394
 // Abitcool(China) Inc.
 IP-ASN,9308
-// Mega Vantage Information Consulting Co., Ltd.
-IP-ASN,63641
 // Guangdong Cloudbase Technology Co., Ltd.
 IP-ASN,63631
 // TAIKANG INSURANCE GROUP CO.,LTD.
@@ -230,8 +230,8 @@ IP-ASN,38375
 IP-ASN,38019
 // Pacnet Business Solutions LTD
 IP-ASN,37965
-// Hangzhou Yingyun Network Technology Co., Ltd.
-IP-ASN,204211
+// XU YINUO
+IP-ASN,218668
 // Aiyun (HK) Network
 IP-ASN,152672
 // China Telecom
@@ -242,20 +242,28 @@ IP-ASN,140726
 IP-ASN,139721
 // APNIC ASN block
 IP-ASN,137746
+// ZhongShanShi QiYi HuDong WangLuoKeJi Ltd
+IP-ASN,136250
 // Beijing Tiantexin Tech. Co., Ltd.
 IP-ASN,136180
 // New York University ASN
 IP-ASN,133475
+// NewMedia Express Pte Ltd
+IP-ASN,133219
 // Beijing Haiyu Technology Co. Ltd..
 IP-ASN,131574
 // Jishi Media Co ., Ltd.
 IP-ASN,63701
+// Mega Vantage Information Consulting Co., Ltd.
+IP-ASN,63641
 // Beijing Autohome imformation technology Co.,Ltd
 IP-ASN,63629
 // China Electronics Technology Cyber Security Co.,LTD
 IP-ASN,63561
 // Shanghai Kuanhui Tech. Co.,ltd
 IP-ASN,59083
+// Shanghai UCloud Information Technology Company Limited
+IP-ASN,59077
 // Microsoft Mobile Alliance Internet Services Co., Ltd
 IP-ASN,59067
 // QingDao WangXin Telcom Corp. Limited
@@ -330,8 +338,6 @@ IP-ASN,138421
 IP-ASN,137758
 // Nanjing, Jiangsu Province, P.R.China.
 IP-ASN,137702
-// ZhongShanShi QiYi HuDong WangLuoKeJi Ltd
-IP-ASN,136250
 // CHINANET Guangdong province Yuexi MAN network
 IP-ASN,136198
 // China Telecom Dehong
@@ -342,8 +348,6 @@ IP-ASN,135629
 IP-ASN,135432
 // CHINANET Nanjing Jishan IDC network
 IP-ASN,134756
-// Tencent Cloud Computing (Beijing) Co., Ltd
-IP-ASN,133478
 // DYXNET of Shenzhen Communication Co., Ltd.
 IP-ASN,9939
 // Internet Finance Laboratory
@@ -404,6 +408,8 @@ IP-ASN,56002
 IP-ASN,55982
 // Magna Automotive Technology and Service(Shanghai)Co.,Ltd
 IP-ASN,55956
+// SHIZHE XU
+IP-ASN,51928
 // The State Information Center of P.R.China
 IP-ASN,4859
 // CNNIC member
@@ -442,14 +448,14 @@ IP-ASN,23852
 IP-ASN,23841
 // Yan Xiangdong
 IP-ASN,219300
-// XU YINUO
-IP-ASN,218668
 // Ye Liliang
 IP-ASN,214899
 // Curious Universe (Chongqing) Technology Co., Ltd
 IP-ASN,214575
 // Xuluo Chen
 IP-ASN,213625
+// Rui Feng
+IP-ASN,211575
 // Jin Shaohai
 IP-ASN,209306
 // Hainan Jinzhao Biotechnology Co. Ltd.
@@ -474,14 +480,14 @@ IP-ASN,17638
 IP-ASN,155103
 // Tenonet (Hangzhou) Co Ltd
 IP-ASN,153725
-// Jilin Province Brick Business Service Limited
-IP-ASN,153376
 // Henan Angran Cloud Computing Technology Co. Ltd
 IP-ASN,152092
 // Hebei Sea Whale Technology Co. Ltd.
 IP-ASN,151302
 // The New Development Bank
 IP-ASN,150166
+// Yamu Technologies Co., Ltd.
+IP-ASN,149511
 // China Telecom
 IP-ASN,148981
 // ChinaDataCom Corporation Limited
@@ -588,8 +594,6 @@ IP-ASN,63603
 IP-ASN,63593
 // China Novartis Institutes for Bio-Medical Research Co., Ltd.
 IP-ASN,63580
-// Shanghai UCloud Information Technology Company Limited
-IP-ASN,59077
 // Wal-mart (China) Investment Co., Ltd.
 IP-ASN,59049
 // Bei Jing Cloud Times Technology Co.,Ltd
@@ -628,8 +632,6 @@ IP-ASN,55994
 IP-ASN,55991
 // Chinese Academy of Social Sciences
 IP-ASN,55971
-// SHIZHE XU
-IP-ASN,51928
 // China Telecom (Group)
 IP-ASN,4835
 // Shanxi Datong Coal Group Communication Co., Ltd
@@ -678,8 +680,6 @@ IP-ASN,215786
 IP-ASN,215502
 // Bingxin Liu
 IP-ASN,214933
-// Rui Feng
-IP-ASN,211575
 // Licheng MAO
 IP-ASN,210041
 // Wende Tan
@@ -708,14 +708,14 @@ IP-ASN,154010
 IP-ASN,153911
 // Shanghai Huiduan Technology Co., LTD.
 IP-ASN,153726
+// Jilin Province Brick Business Service Limited
+IP-ASN,153376
 // Zhao Chenglin
 IP-ASN,152920
 // Mintel Holding Limited
 IP-ASN,152186
 // China Telecom
 IP-ASN,151823
-// GaonIT
-IP-ASN,151490
 // Sora You
 IP-ASN,151331
 // Juzhi technology co., ltd
@@ -736,8 +736,6 @@ IP-ASN,150145
 IP-ASN,149979
 // China Telecom
 IP-ASN,149837
-// Yamu Technologies Co., Ltd.
-IP-ASN,149511
 // Shenzhen Qiyi Network Technology Co., Ltd.
 IP-ASN,149304
 // China Telecom
@@ -802,8 +800,6 @@ IP-ASN,139462
 IP-ASN,139220
 // Jiangxi Jiujiang IDC
 IP-ASN,139201
-// China Central Depository & Clearing Co., Ltd.
-IP-ASN,139184
 // Thomson Reuters (Beijing) Technology Development Co. Ltd
 IP-ASN,139183
 // Rural Credit Banks Funds Clearing Center
@@ -1206,6 +1202,8 @@ IP-ASN,152120
 IP-ASN,151951
 // Chen Xinyu
 IP-ASN,151673
+// GaonIT
+IP-ASN,151490
 // Shanghai Luogu Network Technology Co., Ltd.
 IP-ASN,151464
 // Shenzhen Humeng Technology Co., Ltd
@@ -1324,6 +1322,8 @@ IP-ASN,139587
 IP-ASN,139266
 // Beijing Yu Jia Heng Tong Communications and Information Co., Ltd.
 IP-ASN,139189
+// China Central Depository & Clearing Co., Ltd.
+IP-ASN,139184
 // Shandong eshinton Network Technology Co., Ltd.
 IP-ASN,139180
 // Hangzhou Woodnn Technology Co., Ltd.
@@ -1738,8 +1738,6 @@ IP-ASN,198516
 IP-ASN,198266
 // YONG LI
 IP-ASN,198135
-// Hangzhou Silicon-based Agile Technology Limited
-IP-ASN,198078
 // Yucheng Zhu
 IP-ASN,198025
 // XU ZIYAO
